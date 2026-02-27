@@ -1,0 +1,1916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Private AI Global — Marketing & Promotion Plan 2026</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --bg-primary: #0a0f14;
+            --bg-secondary: #111820;
+            --bg-card: #161f2a;
+            --bg-card-hover: #1c2b3a;
+            --teal: #00c9a7;
+            --teal-dark: #009e84;
+            --teal-light: #00e5c0;
+            --accent: #0ff0d4;
+            --text-primary: #e8f4f0;
+            --text-secondary: #8ab8b0;
+            --text-muted: #4a7a70;
+            --border: #1e3040;
+            --border-teal: #003d30;
+            --red: #ff4d6d;
+            --yellow: #ffd166;
+            --blue: #4cc9f0;
+            --purple: #7b2fff;
+            --green: #06d6a0;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+        }
+        header {
+            background: linear-gradient(135deg, #0a1a18 0%, #0d2420 50%, #0a1a18 100%);
+            border-bottom: 2px solid var(--teal-dark);
+            padding: 24px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 30px rgba(0,201,167,0.15);
+        }
+        .logo-area { display: flex; align-items: center; gap: 16px; }
+        .logo-icon {
+            width: 48px; height: 48px;
+            background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+            border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 22px; font-weight: 900; color: #000;
+        }
+        .logo-text h1 { font-size: 22px; font-weight: 800; color: var(--teal-light); letter-spacing: 1px; }
+        .logo-text p { font-size: 12px; color: var(--text-secondary); letter-spacing: 2px; text-transform: uppercase; }
+        .header-meta { text-align: right; }
+        .header-meta .badge {
+            display: inline-block;
+            background: rgba(0,201,167,0.15);
+            border: 1px solid var(--teal-dark);
+            color: var(--teal);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+        .header-meta p { font-size: 12px; color: var(--text-muted); }
+
+        /* TABS */
+        .tab-nav {
+            background: var(--bg-secondary);
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            overflow-x: auto;
+            scrollbar-width: thin;
+            scrollbar-color: var(--teal-dark) var(--bg-secondary);
+            padding: 0 20px;
+            gap: 2px;
+        }
+        .tab-nav::-webkit-scrollbar { height: 4px; }
+        .tab-nav::-webkit-scrollbar-track { background: var(--bg-secondary); }
+        .tab-nav::-webkit-scrollbar-thumb { background: var(--teal-dark); border-radius: 2px; }
+        .tab-btn {
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            padding: 14px 18px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 500;
+            white-space: nowrap;
+            border-bottom: 3px solid transparent;
+            transition: all 0.2s;
+            letter-spacing: 0.3px;
+        }
+        .tab-btn:hover { color: var(--text-secondary); background: rgba(0,201,167,0.05); }
+        .tab-btn.active {
+            color: var(--teal);
+            border-bottom-color: var(--teal);
+            background: rgba(0,201,167,0.08);
+        }
+        .tab-content { display: none; padding: 32px 40px; max-width: 1400px; margin: 0 auto; }
+        .tab-content.active { display: block; }
+
+        /* CARDS */
+        .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 32px; }
+        .stat-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .stat-card:hover { transform: translateY(-2px); border-color: var(--teal-dark); }
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--teal), var(--teal-dark));
+        }
+        .stat-card .label { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+        .stat-card .value { font-size: 28px; font-weight: 800; color: var(--teal); line-height: 1; }
+        .stat-card .sub { font-size: 12px; color: var(--text-secondary); margin-top: 6px; }
+        .stat-card .icon { position: absolute; top: 16px; right: 16px; font-size: 28px; opacity: 0.2; }
+
+        /* SECTION HEADINGS */
+        .section { margin-bottom: 40px; }
+        .section-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--teal-light);
+            margin-bottom: 16px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border-teal);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .section-title .dot {
+            width: 8px; height: 8px;
+            background: var(--teal);
+            border-radius: 50%;
+        }
+        h2.page-title {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+        .page-subtitle { font-size: 15px; color: var(--text-secondary); margin-bottom: 28px; }
+
+        /* TABLES */
+        .table-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid var(--border); margin-bottom: 24px; }
+        table { width: 100%; border-collapse: collapse; font-size: 13px; }
+        thead tr { background: linear-gradient(90deg, #0d2420, #111820); }
+        thead th {
+            padding: 12px 16px;
+            text-align: left;
+            color: var(--teal);
+            font-weight: 600;
+            font-size: 12px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            border-bottom: 1px solid var(--border);
+        }
+        tbody tr { border-bottom: 1px solid var(--border); transition: background 0.15s; }
+        tbody tr:last-child { border-bottom: none; }
+        tbody tr:hover { background: var(--bg-card-hover); }
+        tbody td { padding: 11px 16px; color: var(--text-primary); vertical-align: top; line-height: 1.5; }
+        td .tag {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 600;
+            margin: 1px;
+        }
+        .tag-high { background: rgba(6,214,160,0.15); color: var(--green); border: 1px solid rgba(6,214,160,0.3); }
+        .tag-med { background: rgba(255,209,102,0.15); color: var(--yellow); border: 1px solid rgba(255,209,102,0.3); }
+        .tag-low { background: rgba(76,201,240,0.15); color: var(--blue); border: 1px solid rgba(76,201,240,0.3); }
+        .tag-teal { background: rgba(0,201,167,0.15); color: var(--teal); border: 1px solid rgba(0,201,167,0.3); }
+        .tag-red { background: rgba(255,77,109,0.15); color: var(--red); border: 1px solid rgba(255,77,109,0.3); }
+
+        /* GRID LAYOUTS */
+        .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 32px; }
+        .three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; margin-bottom: 32px; }
+        @media (max-width: 900px) { .two-col, .three-col { grid-template-columns: 1fr; } }
+
+        /* CONTENT CARDS */
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+        }
+        .card h3 { font-size: 16px; color: var(--teal-light); margin-bottom: 14px; font-weight: 700; }
+        .card ul { list-style: none; }
+        .card ul li {
+            padding: 7px 0;
+            border-bottom: 1px solid var(--border);
+            font-size: 13px;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .card ul li:last-child { border-bottom: none; }
+        .card ul li::before { content: '▶'; color: var(--teal); font-size: 9px; margin-top: 4px; flex-shrink: 0; }
+
+        /* CHART CONTAINERS */
+        .chart-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+        .chart-card h3 { font-size: 15px; color: var(--teal-light); margin-bottom: 20px; font-weight: 700; }
+        .chart-container { position: relative; height: 300px; }
+        .chart-container-lg { position: relative; height: 380px; }
+
+        /* PRIORITY ITEMS */
+        .priority-list { list-style: none; }
+        .priority-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 16px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            margin-bottom: 12px;
+            transition: border-color 0.2s;
+        }
+        .priority-item:hover { border-color: var(--teal-dark); }
+        .priority-num {
+            width: 32px; height: 32px;
+            background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+            border-radius: 8px;
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 800; font-size: 14px; color: #000;
+            flex-shrink: 0;
+        }
+        .priority-item h4 { font-size: 14px; color: var(--text-primary); margin-bottom: 4px; }
+        .priority-item p { font-size: 13px; color: var(--text-secondary); line-height: 1.5; }
+
+        /* TIMELINE */
+        .timeline { position: relative; padding-left: 30px; }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 10px; top: 0; bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--teal), var(--teal-dark), transparent);
+        }
+        .timeline-item { position: relative; margin-bottom: 24px; }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -24px; top: 6px;
+            width: 12px; height: 12px;
+            background: var(--teal);
+            border-radius: 50%;
+            border: 2px solid var(--bg-primary);
+        }
+        .timeline-item h4 { font-size: 14px; color: var(--teal); margin-bottom: 6px; }
+        .timeline-item p { font-size: 13px; color: var(--text-secondary); line-height: 1.5; }
+
+        /* CHECKBOX ITEMS */
+        .checklist { list-style: none; }
+        .checklist li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 10px 14px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            margin-bottom: 8px;
+            font-size: 13px;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: all 0.2s;
+            user-select: none;
+        }
+        .checklist li:hover { border-color: var(--teal-dark); color: var(--text-primary); }
+        .checklist li input[type=checkbox] {
+            accent-color: var(--teal);
+            width: 16px; height: 16px;
+            flex-shrink: 0;
+            margin-top: 1px;
+            cursor: pointer;
+        }
+        .checklist li.done { opacity: 0.5; text-decoration: line-through; }
+
+        /* CONTACT SECTION */
+        .contact-bar {
+            background: linear-gradient(135deg, #0d2420, #111820);
+            border: 1px solid var(--border-teal);
+            border-radius: 12px;
+            padding: 20px 28px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+        .contact-item { display: flex; align-items: center; gap: 10px; }
+        .contact-item .icon { font-size: 18px; }
+        .contact-item a { color: var(--teal); text-decoration: none; font-size: 14px; font-weight: 500; }
+        .contact-item a:hover { color: var(--teal-light); text-decoration: underline; }
+        .contact-item span { font-size: 14px; color: var(--text-secondary); }
+
+        /* HIGHLIGHT BOX */
+        .highlight-box {
+            background: rgba(0,201,167,0.07);
+            border: 1px solid var(--border-teal);
+            border-left: 4px solid var(--teal);
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin-bottom: 20px;
+            font-size: 13px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        .highlight-box strong { color: var(--teal); }
+
+        /* LINK STYLES */
+        a.ext-link { color: var(--teal); text-decoration: none; font-size: 12px; }
+        a.ext-link:hover { color: var(--teal-light); text-decoration: underline; }
+
+        /* PRICING CARDS */
+        .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 28px; }
+        .price-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .price-card.featured { border-color: var(--teal); }
+        .price-card.featured::after {
+            content: 'POPULAR';
+            position: absolute;
+            top: 10px; right: -18px;
+            background: var(--teal);
+            color: #000;
+            font-size: 9px;
+            font-weight: 800;
+            padding: 3px 24px;
+            transform: rotate(45deg);
+            letter-spacing: 1px;
+        }
+        .price-card h4 { font-size: 13px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; }
+        .price-card .price { font-size: 26px; font-weight: 800; color: var(--teal); }
+        .price-card .price-sub { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+        .price-card .price-desc { font-size: 12px; color: var(--text-secondary); margin-top: 10px; line-height: 1.5; }
+
+        /* BADGES */
+        .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            border: 1px solid;
+        }
+        .badge-teal { background: rgba(0,201,167,0.1); color: var(--teal); border-color: rgba(0,201,167,0.3); }
+        .badge-blue { background: rgba(76,201,240,0.1); color: var(--blue); border-color: rgba(76,201,240,0.3); }
+        .badge-yellow { background: rgba(255,209,102,0.1); color: var(--yellow); border-color: rgba(255,209,102,0.3); }
+        .badge-red { background: rgba(255,77,109,0.1); color: var(--red); border-color: rgba(255,77,109,0.3); }
+        .badge-green { background: rgba(6,214,160,0.1); color: var(--green); border-color: rgba(6,214,160,0.3); }
+
+        /* FOOTER */
+        footer {
+            background: var(--bg-secondary);
+            border-top: 1px solid var(--border);
+            padding: 24px 40px;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 12px;
+        }
+        footer a { color: var(--teal); text-decoration: none; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-area">
+        <div class="logo-icon">P</div>
+        <div class="logo-text">
+            <h1>PRIVATE AI GLOBAL</h1>
+            <p>Marketing & Promotion Plan — 2026</p>
+        </div>
+    </div>
+    <div class="header-meta">
+        <div class="badge">ISO 27001 Certified</div>
+        <p>privateaiglobal.com &nbsp;|&nbsp; +1 (346) 515-0361</p>
+    </div>
+</header>
+
+<!-- TAB NAVIGATION -->
+<nav class="tab-nav" id="tabNav">
+    <button class="tab-btn active" onclick="showTab('exec')">01 Executive Summary</button>
+    <button class="tab-btn" onclick="showTab('market')">02 Market Analysis</button>
+    <button class="tab-btn" onclick="showTab('digital')">03 Digital Marketing</button>
+    <button class="tab-btn" onclick="showTab('social')">04 Social Media & PR</button>
+    <button class="tab-btn" onclick="showTab('events')">05 Events & Conferences</button>
+    <button class="tab-btn" onclick="showTab('partners')">06 Partnerships & Channels</button>
+    <button class="tab-btn" onclick="showTab('sales')">07 Sales & Outreach</button>
+    <button class="tab-btn" onclick="showTab('training')">08 Training & Books</button>
+    <button class="tab-btn" onclick="showTab('budget')">09 Budget & ROI</button>
+    <button class="tab-btn" onclick="showTab('action')">10 Action Plan</button>
+</nav>
+
+
+<!-- TAB 1: EXECUTIVE SUMMARY -->
+<div id="tab-exec" class="tab-content active">
+    <h2 class="page-title">Executive Summary</h2>
+    <p class="page-subtitle">Private AI Global — 2026 Go-To-Market Strategy Overview</p>
+
+    <div class="contact-bar">
+        <div class="contact-item"><span class="icon">🌐</span><a href="https://privateaiglobal.com" target="_blank">privateaiglobal.com</a></div>
+        <div class="contact-item"><span class="icon">📧</span><a href="mailto:info@PrivateAIglobal.com">info@PrivateAIglobal.com</a></div>
+        <div class="contact-item"><span class="icon">📞</span><span>+1 (346) 515-0361</span></div>
+        <div class="contact-item"><span class="icon">🏆</span><span>ISO 27001 Certified</span></div>
+    </div>
+
+    <div class="stat-grid">
+        <div class="stat-card"><div class="icon">💰</div><div class="label">Enterprise Private AI Market (2030)</div><div class="value">$1.8T</div><div class="sub">Projected global market size</div></div>
+        <div class="stat-card"><div class="icon">📈</div><div class="label">Market CAGR (2024–2030)</div><div class="value">38.1%</div><div class="sub">Fastest growing tech segment</div></div>
+        <div class="stat-card"><div class="icon">🔒</div><div class="label">Client Retention Rate</div><div class="value">98%</div><div class="sub">Industry avg: 72%</div></div>
+        <div class="stat-card"><div class="icon">🏢</div><div class="label">Enterprise Deployments</div><div class="value">50+</div><div class="sub">Across 8 verticals</div></div>
+        <div class="stat-card"><div class="icon">🛡️</div><div class="label">Enterprises Citing Privacy #1 AI Concern</div><div class="value">78%</div><div class="sub">Source: Gartner 2025</div></div>
+        <div class="stat-card"><div class="icon">🚀</div><div class="label">Total Addressable Market (TAM)</div><div class="value">$487B</div><div class="sub">Private/secure AI segment 2026</div></div>
+    </div>
+
+    <div class="two-col">
+        <div class="chart-card">
+            <h3>Private AI Market Growth Projections (2024–2030)</h3>
+            <div class="chart-container">
+                <canvas id="growthChart"></canvas>
+            </div>
+        </div>
+        <div class="chart-card">
+            <h3>Revenue Opportunity by Product Line</h3>
+            <div class="chart-container">
+                <canvas id="revenueLineChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Company Value Proposition</div>
+        <div class="highlight-box">
+            Private AI Global is the <strong>only enterprise AI provider</strong> offering a complete trifecta: <strong>Zero-Exposure Architecture™</strong> (data never leaves your infrastructure), <strong>Vault-to-Vector™</strong> (secure document ingestion pipeline), and <strong>SecureRAG™</strong> (retrieval-augmented generation with end-to-end encryption). With pricing starting at <strong>$999 one-time</strong> vs. $50,000+/year SaaS alternatives, Private AI Global delivers <strong>10–20x cost advantage</strong> over enterprise ChatGPT, Microsoft Copilot, and Google Gemini deployments.
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Top 5 Strategic Priorities for 2026</div>
+        <ul class="priority-list">
+            <li class="priority-item">
+                <div class="priority-num">1</div>
+                <div>
+                    <h4>Dominate Healthcare & Finance Verticals</h4>
+                    <p>HIPAA and SOC 2 compliance requirements make these the highest-value segments. Target 25 new enterprise clients in healthcare and 20 in financial services. Average deal size: $14,998–$24,998. Projected vertical revenue contribution: $1.2M in Year 1.</p>
+                </div>
+            </li>
+            <li class="priority-item">
+                <div class="priority-num">2</div>
+                <div>
+                    <h4>Launch AWS & Azure Marketplace Listings</h4>
+                    <p>Enterprise buyers increasingly procure through cloud marketplaces. AWS Marketplace alone processes $15B+ annually in software sales. Listing Private GPT on AWS, Azure, and GCP Marketplace can generate 30–40% of new leads with zero cold outreach required.</p>
+                </div>
+            </li>
+            <li class="priority-item">
+                <div class="priority-num">3</div>
+                <div>
+                    <h4>Build Thought Leadership via Speaking & Content</h4>
+                    <p>Position founders as the #1 voice on enterprise AI privacy. Target 12 keynote speaking slots at industry conferences (RSA, HIMSS, Money20/20, AWS re:Invent). Publish monthly whitepapers and weekly LinkedIn content. Goal: 50,000 LinkedIn followers by Q4 2026.</p>
+                </div>
+            </li>
+            <li class="priority-item">
+                <div class="priority-num">4</div>
+                <div>
+                    <h4>Scale Training & Education Revenue Stream</h4>
+                    <p>Corporate training programs at $150/person/hour with 5-person minimum create recurring revenue. Partner with 5 universities, list on LinkedIn Learning and Udemy for passive income. Target 200 corporate training engagements in 2026 = $750K+ in training revenue.</p>
+                </div>
+            </li>
+            <li class="priority-item">
+                <div class="priority-num">5</div>
+                <div>
+                    <h4>ABM Campaign Targeting Fortune 1000 CISOs & CTOs</h4>
+                    <p>Account-Based Marketing to 500 pre-qualified enterprises with $500M+ revenue in regulated industries. Personalized outreach sequences, LinkedIn ads, and direct mail. Pipeline goal: $10M+ qualified pipeline by Q3 2026. Convert 15% = $1.5M revenue.</p>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Pricing Overview</div>
+        <div class="price-grid">
+            <div class="price-card">
+                <h4>Starter</h4>
+                <div class="price">$999</div>
+                <div class="price-sub">One-Time License</div>
+                <div class="price-desc">SMB entry point. Private GPT deployment, basic document intelligence, email support. +$500/mo maintenance.</div>
+            </div>
+            <div class="price-card">
+                <h4>Base</h4>
+                <div class="price">$4,998</div>
+                <div class="price-sub">One-Time License</div>
+                <div class="price-desc">Growing teams. AI Agents included, custom integrations, business automation workflows. +$1,500/mo maintenance.</div>
+            </div>
+            <div class="price-card featured">
+                <h4>Business</h4>
+                <div class="price">$14,998</div>
+                <div class="price-sub">One-Time License</div>
+                <div class="price-desc">Mid-market enterprises. Full SecureRAG™ suite, Vault-to-Vector™, multi-department deployment. +$3,000/mo maintenance.</div>
+            </div>
+            <div class="price-card">
+                <h4>Corporate</h4>
+                <div class="price">$24,998</div>
+                <div class="price-sub">One-Time License</div>
+                <div class="price-desc">Enterprise-wide deployment. Zero-Exposure Architecture™, SLA guarantees, dedicated support team. +$5,000/mo maintenance.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>2026 Marketing Investment Summary</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Channel</th><th>Annual Budget</th><th>Expected Leads</th><th>Expected Revenue Contribution</th><th>Priority</th></tr></thead>
+                <tbody>
+                    <tr><td>Content Marketing & SEO</td><td>$60,000</td><td>400–600</td><td>$800K–$1.2M</td><td><span class="tag tag-high">High</span></td></tr>
+                    <tr><td>LinkedIn Advertising & ABM</td><td>$120,000</td><td>300–500</td><td>$1.5M–$2.5M</td><td><span class="tag tag-high">High</span></td></tr>
+                    <tr><td>Events & Conferences</td><td>$150,000</td><td>200–400</td><td>$1.2M–$2M</td><td><span class="tag tag-high">High</span></td></tr>
+                    <tr><td>Channel Partnerships</td><td>$40,000</td><td>500–1,000</td><td>$2M–$4M</td><td><span class="tag tag-high">High</span></td></tr>
+                    <tr><td>PR & Analyst Relations</td><td>$80,000</td><td>150–250</td><td>$500K–$1M</td><td><span class="tag tag-med">Medium</span></td></tr>
+                    <tr><td>Google PPC & SEM</td><td>$60,000</td><td>250–400</td><td>$600K–$1M</td><td><span class="tag tag-med">Medium</span></td></tr>
+                    <tr><td>Training & Book Marketing</td><td>$30,000</td><td>100–200</td><td>$300K–$750K</td><td><span class="tag tag-med">Medium</span></td></tr>
+                    <tr><td>Email & Outbound SDR</td><td>$60,000</td><td>200–350</td><td>$500K–$900K</td><td><span class="tag tag-med">Medium</span></td></tr>
+                    <tr><td><strong>TOTAL</strong></td><td><strong>$600,000</strong></td><td><strong>2,100–3,700</strong></td><td><strong>$7.4M–$13.35M</strong></td><td><span class="tag tag-high">Strategic</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- TAB 2: MARKET ANALYSIS -->
+<div id="tab-market" class="tab-content">
+    <h2 class="page-title">Market Analysis</h2>
+    <p class="page-subtitle">Target Industries, Ideal Customer Profile, Competitive Landscape & Market Sizing</p>
+
+    <div class="stat-grid">
+        <div class="stat-card"><div class="label">Private AI Market TAM 2026</div><div class="value">$487B</div><div class="sub">Addressable enterprise segment</div></div>
+        <div class="stat-card"><div class="label">Enterprises with AI Privacy Concerns</div><div class="value">78%</div><div class="sub">Gartner 2025 Enterprise AI Survey</div></div>
+        <div class="stat-card"><div class="label">Healthcare AI Spend 2026</div><div class="value">$102B</div><div class="sub">HIPAA-compliant AI segment</div></div>
+        <div class="stat-card"><div class="label">Financial AI Market 2026</div><div class="value">$130B</div><div class="sub">Regulated finance AI segment</div></div>
+        <div class="stat-card"><div class="label">Avg Enterprise AI Budget</div><div class="value">$4.2M</div><div class="sub">Per organization annually</div></div>
+        <div class="stat-card"><div class="label">Private Deployment Preference</div><div class="value">64%</div><div class="sub">Fortune 500 AI survey 2025</div></div>
+    </div>
+
+    <div class="two-col">
+        <div class="chart-card">
+            <h3>Market Opportunity by Industry ($B, 2026)</h3>
+            <div class="chart-container">
+                <canvas id="industryBarChart"></canvas>
+            </div>
+        </div>
+        <div class="chart-card">
+            <h3>Enterprise AI Deployment Preference</h3>
+            <div class="chart-container">
+                <canvas id="deploymentPieChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Target Industries & Opportunity Matrix</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Industry</th><th>Market Size</th><th>Key Driver</th><th>Compliance Need</th><th>Avg Deal Size</th><th>Priority</th></tr></thead>
+                <tbody>
+                    <tr><td>Healthcare & Life Sciences</td><td>$102B</td><td>HIPAA, patient data privacy, clinical AI</td><td>HIPAA, HITECH, FDA 21 CFR</td><td>$14,998–$24,998</td><td><span class="tag tag-high">Tier 1</span></td></tr>
+                    <tr><td>Banking & Financial Services</td><td>$130B</td><td>Fraud detection, risk modeling, compliance reporting</td><td>SOX, GLBA, PCI-DSS, FINRA</td><td>$14,998–$24,998</td><td><span class="tag tag-high">Tier 1</span></td></tr>
+                    <tr><td>Legal & Professional Services</td><td>$48B</td><td>Document review, contract analysis, case research</td><td>Attorney-client privilege, GDPR</td><td>$4,998–$14,998</td><td><span class="tag tag-high">Tier 1</span></td></tr>
+                    <tr><td>Government & Defense</td><td>$87B</td><td>Classified data, sovereign AI, mission-critical systems</td><td>FedRAMP, ITAR, CMMC, IL4/IL5</td><td>$24,998+</td><td><span class="tag tag-high">Tier 1</span></td></tr>
+                    <tr><td>Pharmaceutical & Biotech</td><td>$63B</td><td>Drug discovery, clinical trials, IP protection</td><td>GxP, FDA, EMA, ICH</td><td>$14,998–$24,998</td><td><span class="tag tag-med">Tier 2</span></td></tr>
+                    <tr><td>Manufacturing & Industrial</td><td>$55B</td><td>Predictive maintenance, supply chain, quality control</td><td>ISO 9001, ITAR for defense mfg</td><td>$4,998–$14,998</td><td><span class="tag tag-med">Tier 2</span></td></tr>
+                    <tr><td>Insurance</td><td>$42B</td><td>Claims processing, underwriting, fraud detection</td><td>State insurance regulations, NAIC</td><td>$14,998–$24,998</td><td><span class="tag tag-med">Tier 2</span></td></tr>
+                    <tr><td>Education & Research</td><td>$28B</td><td>Research automation, student data privacy, accreditation</td><td>FERPA, COPPA</td><td>$999–$4,998</td><td><span class="tag tag-low">Tier 3</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="two-col">
+        <div class="section">
+            <div class="section-title"><span class="dot"></span>Ideal Customer Profile (ICP)</div>
+            <div class="card">
+                <h3>Primary ICP — Enterprise</h3>
+                <ul>
+                    <li><strong>Company Size:</strong> 500–50,000 employees</li>
+                    <li><strong>Revenue:</strong> $50M–$10B annually</li>
+                    <li><strong>Industry:</strong> Healthcare, Finance, Legal, Government, Pharma</li>
+                    <li><strong>Geography:</strong> North America (primary), Europe (secondary)</li>
+                    <li><strong>Tech Stack:</strong> Azure/AWS/GCP, Microsoft 365, existing ERP/CRM</li>
+                    <li><strong>Budget Authority:</strong> CTO, CISO, CIO, CDO, VP of IT</li>
+                    <li><strong>Pain Point:</strong> Data privacy with AI adoption — "We can't use ChatGPT because our data can't leave our systems"</li>
+                    <li><strong>Buying Trigger:</strong> Compliance audit, competitor AI adoption, board pressure, data breach incident</li>
+                    <li><strong>Decision Timeline:</strong> 30–90 days for Starter; 90–180 days for Corporate</li>
+                    <li><strong>Budget Cycle:</strong> Q4 planning for Q1 implementation; mid-year supplementals</li>
+                </ul>
+            </div>
+        </div>
+        <div class="section">
+            <div class="section-title"><span class="dot"></span>Secondary ICP — Mid-Market & Training</div>
+            <div class="card">
+                <h3>Secondary ICP — Mid-Market & Education</h3>
+                <ul>
+                    <li><strong>Company Size:</strong> 50–500 employees</li>
+                    <li><strong>Revenue:</strong> $5M–$50M annually</li>
+                    <li><strong>Industry:</strong> Law firms, regional banks, specialty clinics, manufacturers</li>
+                    <li><strong>Entry Point:</strong> $999 Starter or training workshops</li>
+                    <li><strong>Budget Authority:</strong> CEO, COO, IT Director, Office Manager</li>
+                    <li><strong>Pain Point:</strong> Need AI efficiency but can't afford enterprise SaaS tools</li>
+                    <li><strong>Buying Trigger:</strong> Competitor using AI, staff efficiency mandates, cost pressure</li>
+                    <li><strong>Training Buyer:</strong> HR Director, L&D Manager, Chief Learning Officer</li>
+                    <li><strong>Training Budget:</strong> $10K–$100K/year professional development</li>
+                    <li><strong>Upsell Path:</strong> Training → Starter → Business tier within 12 months</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Competitive Landscape — Private AI vs. Public AI Tools</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Competitor</th><th>Type</th><th>Annual Cost (Enterprise)</th><th>Data Privacy</th><th>On-Premise</th><th>Our Advantage</th></tr></thead>
+                <tbody>
+                    <tr><td>ChatGPT Enterprise (OpenAI)</td><td>Public Cloud SaaS</td><td>$30–$60/user/mo ($360K–$720K/yr for 1K users)</td><td><span class="tag tag-red">Data leaves org</span></td><td><span class="tag tag-red">No</span></td><td>10–20x cheaper; data never leaves; no training on your data</td></tr>
+                    <tr><td>Microsoft Copilot M365</td><td>Cloud SaaS</td><td>$30/user/mo ($360K/yr for 1K users)</td><td><span class="tag tag-med">Microsoft controlled</span></td><td><span class="tag tag-red">No</span></td><td>On-premise option; no dependency on Microsoft ecosystem</td></tr>
+                    <tr><td>Google Gemini for Workspace</td><td>Cloud SaaS</td><td>$30/user/mo + enterprise licensing</td><td><span class="tag tag-red">Google data practices</span></td><td><span class="tag tag-red">No</span></td><td>Zero-Exposure Architecture™ — absolute data sovereignty</td></tr>
+                    <tr><td>AWS Bedrock (Private deployment)</td><td>Cloud AI Platform</td><td>$50K–$500K/yr (compute + licensing)</td><td><span class="tag tag-med">AWS-controlled infra</span></td><td><span class="tag tag-med">Partial</span></td><td>True on-premise; no ongoing compute costs; one-time license</td></tr>
+                    <tr><td>Azure OpenAI Private</td><td>Cloud AI Platform</td><td>$75K–$300K/yr</td><td><span class="tag tag-med">Azure-controlled</span></td><td><span class="tag tag-med">Partial</span></td><td>Vendor-independent; works on any infrastructure</td></tr>
+                    <tr><td>Palantir AIP</td><td>Enterprise AI Platform</td><td>$1M–$10M/yr</td><td><span class="tag tag-teal">Strong</span></td><td><span class="tag tag-teal">Yes</span></td><td>40–400x cheaper; faster deployment (days not months)</td></tr>
+                    <tr><td><strong>Private AI Global</strong></td><td><strong>On-Premise AI Suite</strong></td><td><strong>$999–$24,998 one-time</strong></td><td><span class="tag tag-high">Zero-Exposure™</span></td><td><span class="tag tag-high">Yes</span></td><td><strong>Best-in-class privacy + lowest TCO in market</strong></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Key Market Statistics & Trends</div>
+        <div class="three-col">
+            <div class="card">
+                <h3>Privacy & Security Trends</h3>
+                <ul>
+                    <li>78% of enterprises cite data privacy as #1 AI concern (Gartner 2025)</li>
+                    <li>91% of Fortune 500 companies have banned or restricted ChatGPT usage</li>
+                    <li>AI data breach incidents increased 340% in 2024 (IBM Cost of Data Breach)</li>
+                    <li>Average cost of AI-related data breach: $4.88M (IBM, 2025)</li>
+                    <li>GDPR AI-related fines exceeded €2.4B in 2024</li>
+                    <li>EU AI Act mandates on-premise options for high-risk AI by 2026</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Enterprise AI Adoption</h3>
+                <ul>
+                    <li>Enterprise AI market to reach $1.8 trillion by 2030 (McKinsey)</li>
+                    <li>64% of large enterprises prefer private/hybrid AI deployment</li>
+                    <li>AI adoption grew 270% in regulated industries from 2023–2025</li>
+                    <li>76% of CISOs say AI privacy is their fastest-growing concern</li>
+                    <li>Only 12% of enterprises currently have a compliant AI strategy</li>
+                    <li>Average AI project failure rate due to data concerns: 42%</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Buying Behavior</h3>
+                <ul>
+                    <li>87% of enterprise AI purchases involve 3+ decision makers</li>
+                    <li>Average B2B tech sales cycle: 6–9 months for enterprise</li>
+                    <li>70% of buyers complete 60% of research before vendor contact</li>
+                    <li>Content marketing generates 3x more leads at 62% lower cost</li>
+                    <li>LinkedIn drives 80% of B2B social media leads</li>
+                    <li>Customer referrals close 4x faster with 37% higher retention</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- TAB 3: DIGITAL MARKETING -->
+<div id="tab-digital" class="tab-content">
+    <h2 class="page-title">Digital Marketing Strategy</h2>
+    <p class="page-subtitle">SEO, PPC, Content Marketing, Email Sequences & Landing Page Recommendations</p>
+
+    <div class="stat-grid">
+        <div class="stat-card"><div class="label">Target Monthly Organic Visitors</div><div class="value">25K</div><div class="sub">By Q4 2026 via SEO</div></div>
+        <div class="stat-card"><div class="label">Target Keyword Rankings (Top 3)</div><div class="value">50+</div><div class="sub">High-intent enterprise keywords</div></div>
+        <div class="stat-card"><div class="label">Email List Target</div><div class="value">10K</div><div class="sub">Qualified enterprise contacts by Q3</div></div>
+        <div class="stat-card"><div class="label">PPC Monthly Budget</div><div class="value">$5K</div><div class="sub">Google + LinkedIn Ads</div></div>
+        <div class="stat-card"><div class="label">Target Email Open Rate</div><div class="value">32%</div><div class="sub">Industry avg: 21%</div></div>
+        <div class="stat-card"><div class="label">Blog Posts per Month</div><div class="value">8</div><div class="sub">Long-form SEO content</div></div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>SEO Strategy — Target Keywords</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Keyword</th><th>Monthly Volume</th><th>Competition</th><th>CPC</th><th>Intent</th><th>Priority</th></tr></thead>
+                <tbody>
+                    <tr><td>private AI for enterprise</td><td>2,400</td><td>Medium</td><td>$18.40</td><td>Commercial</td><td><span class="tag tag-high">P1</span></td></tr>
+                    <tr><td>on-premise ChatGPT alternative</td><td>1,900</td><td>Low</td><td>$22.10</td><td>Commercial</td><td><span class="tag tag-high">P1</span></td></tr>
+                    <tr><td>secure AI for healthcare</td><td>1,600</td><td>Medium</td><td>$28.50</td><td>Commercial</td><td><span class="tag tag-high">P1</span></td></tr>
+                    <tr><td>HIPAA compliant AI chatbot</td><td>3,200</td><td>Medium</td><td>$32.00</td><td>Commercial</td><td><span class="tag tag-high">P1</span></td></tr>
+                    <tr><td>private GPT deployment</td><td>1,100</td><td>Low</td><td>$15.20</td><td>Commercial</td><td><span class="tag tag-high">P1</span></td></tr>
+                    <tr><td>AI agents for enterprise</td><td>4,400</td><td>High</td><td>$24.80</td><td>Commercial</td><td><span class="tag tag-high">P1</span></td></tr>
+                    <tr><td>secure AI for law firms</td><td>880</td><td>Low</td><td>$35.50</td><td>Commercial</td><td><span class="tag tag-high">P1</span></td></tr>
+                    <tr><td>enterprise AI data privacy</td><td>2,900</td><td>Medium</td><td>$19.60</td><td>Informational</td><td><span class="tag tag-med">P2</span></td></tr>
+                    <tr><td>SOC 2 compliant AI platform</td><td>1,200</td><td>Medium</td><td>$26.40</td><td>Commercial</td><td><span class="tag tag-med">P2</span></td></tr>
+                    <tr><td>AI automation for financial services</td><td>2,100</td><td>High</td><td>$31.20</td><td>Commercial</td><td><span class="tag tag-med">P2</span></td></tr>
+                    <tr><td>document intelligence software</td><td>1,800</td><td>Medium</td><td>$20.80</td><td>Commercial</td><td><span class="tag tag-med">P2</span></td></tr>
+                    <tr><td>private large language model deployment</td><td>720</td><td>Low</td><td>$18.90</td><td>Commercial</td><td><span class="tag tag-med">P2</span></td></tr>
+                    <tr><td>AI training workshop corporate</td><td>1,400</td><td>Low</td><td>$12.40</td><td>Commercial</td><td><span class="tag tag-med">P2</span></td></tr>
+                    <tr><td>zero trust AI security</td><td>3,600</td><td>High</td><td>$22.60</td><td>Informational</td><td><span class="tag tag-low">P3</span></td></tr>
+                    <tr><td>retrieval augmented generation enterprise</td><td>2,200</td><td>Medium</td><td>$17.30</td><td>Informational</td><td><span class="tag tag-low">P3</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="highlight-box">
+            <strong>SEO Tools Recommended:</strong> Ahrefs (<a href="https://ahrefs.com" target="_blank" class="ext-link">ahrefs.com</a>), SEMrush (<a href="https://semrush.com" target="_blank" class="ext-link">semrush.com</a>), Screaming Frog (<a href="https://screamingfrog.co.uk" target="_blank" class="ext-link">screamingfrog.co.uk</a>), SurferSEO (<a href="https://surferseo.com" target="_blank" class="ext-link">surferseo.com</a>). Budget: $500–$800/month for tooling. Target Domain Rating (DR) of 50+ within 18 months through high-quality backlinks from industry publications and university partnerships.
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Google PPC / Paid Search Strategy</div>
+        <div class="two-col">
+            <div class="card">
+                <h3>Campaign Structure</h3>
+                <ul>
+                    <li><strong>Campaign 1 — Brand:</strong> "Private AI Global" branded keywords, protect brand, $300/mo</li>
+                    <li><strong>Campaign 2 — Competitor:</strong> Bid on "ChatGPT enterprise", "Copilot alternative", "Microsoft AI alternative" — $1,200/mo</li>
+                    <li><strong>Campaign 3 — Healthcare:</strong> HIPAA AI, secure AI healthcare — $800/mo</li>
+                    <li><strong>Campaign 4 — Finance:</strong> Compliant AI banking, SOX AI — $800/mo</li>
+                    <li><strong>Campaign 5 — Legal:</strong> AI for law firms, attorney AI — $600/mo</li>
+                    <li><strong>Campaign 6 — Retargeting:</strong> Display/YouTube retargeting site visitors — $400/mo</li>
+                    <li><strong>Platform:</strong> Google Ads (<a href="https://ads.google.com" target="_blank" class="ext-link">ads.google.com</a>)</li>
+                    <li><strong>Monthly Total:</strong> $4,100/mo Google PPC</li>
+                    <li><strong>Target CPC:</strong> $18–$35 per click (enterprise keywords)</li>
+                    <li><strong>Target Conversion Rate:</strong> 3–5% (demo request)</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>LinkedIn Ads Strategy</h3>
+                <ul>
+                    <li><strong>Ad Format 1:</strong> Sponsored Content (thought leadership articles) — $800/mo</li>
+                    <li><strong>Ad Format 2:</strong> Lead Gen Forms (whitepaper downloads) — $600/mo</li>
+                    <li><strong>Ad Format 3:</strong> Message Ads (direct to CISOs/CTOs) — $400/mo</li>
+                    <li><strong>Ad Format 4:</strong> Dynamic Ads (company-specific personalization) — $300/mo</li>
+                    <li><strong>Targeting:</strong> Job titles: CISO, CTO, CIO, VP IT, IT Director + Company size 500+ + Industries: Healthcare, Finance, Legal, Government</li>
+                    <li><strong>Platform:</strong> LinkedIn Ads (<a href="https://business.linkedin.com/marketing-solutions" target="_blank" class="ext-link">LinkedIn Ads Manager</a>)</li>
+                    <li><strong>Monthly Total:</strong> $2,100/mo LinkedIn</li>
+                    <li><strong>Target CPL:</strong> $150–$300 per qualified lead</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Content Marketing Calendar (Q1 2026)</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Week</th><th>Content Piece</th><th>Format</th><th>Target Keyword</th><th>Audience</th><th>Channel</th></tr></thead>
+                <tbody>
+                    <tr><td>Jan W1</td><td>"Why 91% of Fortune 500 Companies Banned ChatGPT (And What They Use Instead)"</td><td>Blog + LinkedIn Article</td><td>ChatGPT enterprise ban</td><td>C-Suite, IT Directors</td><td>Blog, LinkedIn, Email</td></tr>
+                    <tr><td>Jan W2</td><td>Whitepaper: "The Complete Guide to HIPAA-Compliant AI for Healthcare Organizations"</td><td>PDF + Landing Page</td><td>HIPAA compliant AI</td><td>Healthcare CIOs</td><td>PPC, LinkedIn Lead Gen</td></tr>
+                    <tr><td>Jan W3</td><td>"Zero-Exposure Architecture™ Explained: How We Keep Your Data Truly Private"</td><td>Video + Blog</td><td>private AI architecture</td><td>Technical decision makers</td><td>YouTube, Blog, LinkedIn</td></tr>
+                    <tr><td>Jan W4</td><td>Case Study: "How [Regional Bank] Reduced AI Compliance Risk by 100% with Private GPT"</td><td>Case Study PDF</td><td>secure AI banking</td><td>Banking CISOs</td><td>Direct email, Blog</td></tr>
+                    <tr><td>Feb W1</td><td>"The $4.88M Question: Why Enterprise AI Privacy Isn't Optional Anymore"</td><td>Blog Post</td><td>AI data breach cost</td><td>Risk/Compliance Officers</td><td>Blog, LinkedIn, Email</td></tr>
+                    <tr><td>Feb W2</td><td>Checklist: "48-Point AI Security Audit for Enterprise Deployments" (gated)</td><td>Checklist PDF</td><td>AI security audit</td><td>CISOs, IT Security</td><td>PPC, LinkedIn</td></tr>
+                    <tr><td>Feb W3</td><td>"Private AI vs. Public AI: Total Cost of Ownership Calculator" (interactive)</td><td>Web Tool</td><td>AI TCO comparison</td><td>CFOs, CIOs</td><td>Blog, PPC</td></tr>
+                    <tr><td>Feb W4</td><td>Webinar: "Deploying Private AI in Regulated Industries — Live Q&A"</td><td>Live Webinar</td><td>enterprise AI webinar</td><td>All ICP segments</td><td>Email, LinkedIn, PPC</td></tr>
+                    <tr><td>Mar W1</td><td>"EU AI Act 2026: What Every Enterprise Must Do in the Next 90 Days"</td><td>Blog + Infographic</td><td>EU AI Act compliance</td><td>European operations teams</td><td>Blog, LinkedIn, PR</td></tr>
+                    <tr><td>Mar W2</td><td>Whitepaper: "Vault-to-Vector™: Secure Document Intelligence at Enterprise Scale"</td><td>Technical Whitepaper</td><td>enterprise document AI</td><td>CTOs, Solution Architects</td><td>LinkedIn Lead Gen</td></tr>
+                    <tr><td>Mar W3</td><td>"10 Questions to Ask Any AI Vendor Before Signing a Contract"</td><td>Blog + Checklist</td><td>AI vendor evaluation</td><td>Procurement, Legal</td><td>Blog, Email, LinkedIn</td></tr>
+                    <tr><td>Mar W4</td><td>ROI Report: "Measuring AI Productivity Gains Without Risking Compliance"</td><td>Research Report</td><td>AI ROI enterprise</td><td>CFOs, VPs of Operations</td><td>PR, Blog, Direct</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Email Marketing Sequences</div>
+        <div class="three-col">
+            <div class="card">
+                <h3>Sequence 1: New Lead Nurture (8 emails over 30 days)</h3>
+                <ul>
+                    <li><strong>Day 0:</strong> Welcome + whitepaper delivery + founder personal video message</li>
+                    <li><strong>Day 3:</strong> "The 3 Biggest Risks Your Organization Faces Using Public AI Today"</li>
+                    <li><strong>Day 7:</strong> Customer case study relevant to lead's industry</li>
+                    <li><strong>Day 10:</strong> Product overview video: "See Private GPT in 4 Minutes"</li>
+                    <li><strong>Day 14:</strong> ROI calculator link + "What's your AI spend costing you?"</li>
+                    <li><strong>Day 18:</strong> Competitor comparison table PDF + objection handling</li>
+                    <li><strong>Day 23:</strong> Social proof: "50+ enterprises trust Private AI Global"</li>
+                    <li><strong>Day 30:</strong> Soft CTA: "Schedule a 15-min discovery call"</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Sequence 2: Demo No-Show Re-Engagement (5 emails)</h3>
+                <ul>
+                    <li><strong>Day 1:</strong> "Missed you — here's the recording of what we would have covered"</li>
+                    <li><strong>Day 4:</strong> "Quick question: Is data privacy still your #1 AI concern?"</li>
+                    <li><strong>Day 9:</strong> New case study from their specific industry</li>
+                    <li><strong>Day 15:</strong> "We have a new 15-min self-guided demo — no calendar required"</li>
+                    <li><strong>Day 25:</strong> Break-up email: "Should I close your file?" (highest open rate)</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Sequence 3: Post-Demo Proposal Follow-Up (6 emails)</h3>
+                <ul>
+                    <li><strong>Same day:</strong> Demo recap + custom proposal document</li>
+                    <li><strong>Day 2:</strong> "3 questions I forgot to ask during our call..."</li>
+                    <li><strong>Day 5:</strong> Reference customer offer: "Talk to someone just like you"</li>
+                    <li><strong>Day 10:</strong> Relevant news/regulation update + our solution angle</li>
+                    <li><strong>Day 18:</strong> Limited-time offer: "Waive implementation fee this month"</li>
+                    <li><strong>Day 30:</strong> "Final check-in — should we revisit in Q2?"</li>
+                </ul>
+            </div>
+        </div>
+        <div class="highlight-box">
+            <strong>Email Platform Recommendation:</strong> HubSpot (<a href="https://hubspot.com" target="_blank" class="ext-link">hubspot.com</a>) for full CRM + email automation, or ActiveCampaign (<a href="https://activecampaign.com" target="_blank" class="ext-link">activecampaign.com</a>) for advanced automation. Target 32%+ open rate, 8%+ click rate, 2–3% conversion to demo request. Use personalization tokens: industry, company name, pain point segment. A/B test subject lines — emoji vs. no emoji, question vs. statement, length variants.
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Landing Page Strategy</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Page</th><th>URL Slug</th><th>Primary CTA</th><th>Traffic Source</th><th>Lead Magnet</th></tr></thead>
+                <tbody>
+                    <tr><td>Healthcare AI Hub</td><td>/healthcare-ai</td><td>Download HIPAA AI Guide</td><td>Google PPC, LinkedIn</td><td>HIPAA Compliance Whitepaper</td></tr>
+                    <tr><td>Financial Services AI</td><td>/financial-ai</td><td>Schedule Demo</td><td>Google PPC, LinkedIn</td><td>Banking AI ROI Calculator</td></tr>
+                    <tr><td>Legal AI Hub</td><td>/legal-ai</td><td>Download Legal AI Guide</td><td>Google PPC, email</td><td>Attorney-Client Privilege AI Checklist</td></tr>
+                    <tr><td>Government/Defense AI</td><td>/government-ai</td><td>Request FedRAMP Brief</td><td>Trade shows, direct</td><td>FedRAMP Readiness Assessment</td></tr>
+                    <tr><td>ChatGPT Comparison</td><td>/chatgpt-alternative</td><td>Get Free Quote</td><td>Google PPC (competitor)</td><td>Side-by-side comparison PDF</td></tr>
+                    <tr><td>Microsoft Copilot Alt.</td><td>/copilot-alternative</td><td>Get Free Quote</td><td>Google PPC (competitor)</td><td>MS Copilot vs Private AI report</td></tr>
+                    <tr><td>Corporate Training</td><td>/corporate-training</td><td>Request Training Proposal</td><td>LinkedIn, content</td><td>AI Training ROI Calculator</td></tr>
+                    <tr><td>Free ROI Calculator</td><td>/ai-roi-calculator</td><td>Get Full Report</td><td>SEO, social, email</td><td>Personalized ROI Analysis</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- TAB 4: SOCIAL MEDIA & PR -->
+<div id="tab-social" class="tab-content">
+    <h2 class="page-title">Social Media & PR Strategy</h2>
+    <p class="page-subtitle">LinkedIn, Twitter/X, YouTube, PR Publications, Analyst Relations & Influencer Outreach</p>
+
+    <div class="stat-grid">
+        <div class="stat-card"><div class="label">LinkedIn Follower Target (Q4 2026)</div><div class="value">50K</div><div class="sub">Primary B2B social platform</div></div>
+        <div class="stat-card"><div class="label">LinkedIn Lead Share of Social</div><div class="value">80%</div><div class="sub">Industry benchmark</div></div>
+        <div class="stat-card"><div class="label">YouTube Video Target</div><div class="value">48</div><div class="sub">4 videos/month × 12 months</div></div>
+        <div class="stat-card"><div class="label">PR Placements Goal</div><div class="value">24</div><div class="sub">2 major articles/month</div></div>
+        <div class="stat-card"><div class="label">Podcast Appearances Goal</div><div class="value">24</div><div class="sub">2 industry podcasts/month</div></div>
+        <div class="stat-card"><div class="label">Twitter/X Followers Target</div><div class="value">15K</div><div class="sub">Tech & AI community</div></div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>LinkedIn Strategy (Primary Channel)</div>
+        <div class="two-col">
+            <div class="card">
+                <h3>Company Page Strategy</h3>
+                <ul>
+                    <li><strong>Posting Frequency:</strong> 5x per week (Mon–Fri) — never miss a weekday</li>
+                    <li><strong>Content Mix:</strong> 40% thought leadership, 30% product/feature, 20% customer stories, 10% company culture</li>
+                    <li><strong>Post Formats:</strong> Carousels (highest engagement), native video, polls, document posts (PDF carousels), text-only insight posts</li>
+                    <li><strong>Optimal Post Times:</strong> Tue–Thu 8–10am EST, 12–1pm EST (decision-maker window)</li>
+                    <li><strong>Monthly Newsletter:</strong> "Private AI Weekly" — AI privacy news + industry updates, target 5K subscribers by Q2</li>
+                    <li><strong>LinkedIn Events:</strong> Host monthly virtual events, promote 2 weeks in advance</li>
+                    <li><strong>Employee Advocacy:</strong> All team members post 2x/week — amplify company content</li>
+                    <li><strong>LinkedIn Ads Budget:</strong> $2,100/month (see Digital Marketing tab)</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Founder / Personal Brand Strategy</h3>
+                <ul>
+                    <li><strong>Post Frequency:</strong> Founder posts 7x per week (personal account has higher organic reach)</li>
+                    <li><strong>Content Angle:</strong> "Building the future of private AI" — behind-the-scenes, lessons learned, industry commentary</li>
+                    <li><strong>Signature Series:</strong> "AI Privacy Myth #[X]" weekly post — debunking public AI myths</li>
+                    <li><strong>Engagement Tactic:</strong> Comment meaningfully on posts by Gartner, Forrester, SANS, HIMSS within 1 hour of posting</li>
+                    <li><strong>Connection Strategy:</strong> Connect with 20 targeted CISOs/CTOs per day using personalized notes</li>
+                    <li><strong>Goal:</strong> Founder becomes recognized Top Voice in "Enterprise AI" and "AI Security" on LinkedIn by Q3 2026</li>
+                    <li><strong>Tool:</strong> Shield Analytics (<a href="https://shieldapp.ai" target="_blank" class="ext-link">shieldapp.ai</a>) for LinkedIn analytics</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="highlight-box">
+            <strong>LinkedIn Content Calendar Example Week:</strong> Mon — Industry stat/insight ("78% of enterprises won't share data with public AI. Here's what they're doing instead...") | Tue — Product carousel ("Zero-Exposure Architecture™ in 8 slides") | Wed — Customer story ("How a 200-person law firm went from 'we can't use AI' to fully AI-enabled in 14 days") | Thu — Poll ("What's your biggest AI adoption barrier?") | Fri — Personal founder story or team spotlight
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>YouTube Strategy</div>
+        <div class="card">
+            <h3>YouTube Channel: "Private AI Global" — Content Pillars</h3>
+            <ul>
+                <li><strong>Pillar 1 — Explainers (12/yr):</strong> "What is Zero-Exposure Architecture?", "SecureRAG™ Explained", "How Vault-to-Vector™ Works" — target technical decision-makers; optimized for YouTube SEO</li>
+                <li><strong>Pillar 2 — Demo Videos (12/yr):</strong> Private GPT live demos by industry (Healthcare demo, Legal demo, Banking demo) — product-led growth; link to free trial/demo page in description</li>
+                <li><strong>Pillar 3 — Webinar Recordings (12/yr):</strong> Re-publish all webinars as YouTube videos with chapters; drives long-tail SEO value for 3+ years post-publish</li>
+                <li><strong>Pillar 4 — Expert Interviews (12/yr):</strong> Interview CISOs, compliance officers, AI researchers; builds credibility + guests promote to their networks</li>
+                <li><strong>YouTube SEO:</strong> Optimize titles, descriptions, tags for enterprise AI keywords; upload custom thumbnails; add chapters/timestamps; target 10-minute+ videos for higher engagement signals</li>
+                <li><strong>Channel Ads:</strong> Run YouTube pre-roll ads targeting enterprise IT/security professionals; $400/mo budget; retarget website visitors</li>
+                <li><strong>Repurposing:</strong> Each YouTube video → 5 LinkedIn posts + 1 blog post + email sequence snippet + podcast audio</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>PR Strategy — Target Publications</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Publication</th><th>Audience</th><th>Pitch Angle</th><th>Submission / Contact</th><th>Priority</th></tr></thead>
+                <tbody>
+                    <tr><td>Forbes Technology</td><td>Business executives, investors</td><td>"The $4.88M AI Data Breach: Why Private AI Is Now a Business Imperative"</td><td><a href="https://www.forbes.com/sites/forbesstaff/2022/09/21/how-to-submit-an-opinion-piece-to-forbes/" target="_blank" class="ext-link">Forbes Contributor Network</a></td><td><span class="tag tag-high">P1</span></td></tr>
+                    <tr><td>TechCrunch</td><td>Tech founders, investors, early adopters</td><td>"This Houston startup is building private AI that Fortune 500 companies actually trust"</td><td><a href="https://techcrunch.com/submit-a-tip/" target="_blank" class="ext-link">techcrunch.com/submit-a-tip</a></td><td><span class="tag tag-high">P1</span></td></tr>
+                    <tr><td>Harvard Business Review</td><td>C-suite executives globally</td><td>"Why Your AI Strategy Is a Liability Without a Privacy-First Architecture"</td><td><a href="https://hbr.org/guidelines-for-authors" target="_blank" class="ext-link">hbr.org/guidelines-for-authors</a></td><td><span class="tag tag-high">P1</span></td></tr>
+                    <tr><td>Dark Reading (Cybersecurity)</td><td>CISOs, security professionals</td><td>"Zero-Exposure Architecture: Rethinking How AI Handles Enterprise Data"</td><td><a href="https://www.darkreading.com/contact-us" target="_blank" class="ext-link">darkreading.com/contact-us</a></td><td><span class="tag tag-high">P1</span></td></tr>
+                    <tr><td>HealthcareIT News</td><td>Healthcare CIOs, CMIOs, clinical IT</td><td>"How Private AI Is Solving Healthcare's HIPAA-Compliance Problem"</td><td><a href="https://www.healthcareitnews.com/contact" target="_blank" class="ext-link">healthcareitnews.com</a></td><td><span class="tag tag-high">P1</span></td></tr>
+                    <tr><td>American Banker</td><td>Banking executives, fintech leaders</td><td>"The Case for On-Premise AI in Banking: Privacy Without Sacrificing Performance"</td><td><a href="https://www.americanbanker.com/contact" target="_blank" class="ext-link">americanbanker.com</a></td><td><span class="tag tag-high">P1</span></td></tr>
+                    <tr><td>Law Technology Today</td><td>Legal technology professionals</td><td>"Private AI for Law Firms: Document Intelligence Without Attorney-Client Risk"</td><td><a href="https://www.lawtechnologytoday.org/contribute/" target="_blank" class="ext-link">lawtechnologytoday.org</a></td><td><span class="tag tag-med">P2</span></td></tr>
+                    <tr><td>Government Technology</td><td>Government IT, public sector</td><td>"FedRAMP, ITAR, and the Case for Sovereign AI in Government Operations"</td><td><a href="https://www.govtech.com/contact" target="_blank" class="ext-link">govtech.com</a></td><td><span class="tag tag-med">P2</span></td></tr>
+                    <tr><td>VentureBeat AI</td><td>AI/ML practitioners, tech executives</td><td>"How SecureRAG™ Solves the Hallucination-Privacy Trade-Off in Enterprise AI"</td><td><a href="https://venturebeat.com/contact/" target="_blank" class="ext-link">venturebeat.com/contact</a></td><td><span class="tag tag-med">P2</span></td></tr>
+                    <tr><td>SC Magazine (Security)</td><td>Information security professionals</td><td>"ISO 27001 AI: Setting the Gold Standard for Enterprise AI Security"</td><td><a href="https://www.scmagazine.com/contact" target="_blank" class="ext-link">scmagazine.com</a></td><td><span class="tag tag-med">P2</span></td></tr>
+                    <tr><td>MIT Technology Review</td><td>Technical leaders, researchers, academics</td><td>"The Architecture of Trust: How Private AI Deployments Are Changing Enterprise Tech"</td><td><a href="https://www.technologyreview.com/contact/" target="_blank" class="ext-link">technologyreview.com</a></td><td><span class="tag tag-med">P2</span></td></tr>
+                    <tr><td>Fierce Healthcare</td><td>Healthcare executives, administrators</td><td>"AI in Clinical Settings: Why On-Premise Deployment Is Non-Negotiable"</td><td><a href="https://www.fiercehealthcare.com/contact" target="_blank" class="ext-link">fiercehealthcare.com</a></td><td><span class="tag tag-low">P3</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Analyst Relations — Gartner, Forrester & IDC</div>
+        <div class="three-col">
+            <div class="card">
+                <h3>Gartner</h3>
+                <ul>
+                    <li><strong>Goal:</strong> Inclusion in Gartner Magic Quadrant for Enterprise AI Platforms (2027 target)</li>
+                    <li><strong>First Step:</strong> Submit to Gartner Vendor Briefing Program — free inquiry for vendors</li>
+                    <li><strong>Contact:</strong> <a href="https://www.gartner.com/en/contact/vendor-briefings" target="_blank" class="ext-link">gartner.com/vendor-briefings</a></li>
+                    <li><strong>Analyst Focus:</strong> Analysts covering AI, cybersecurity, digital workplace</li>
+                    <li><strong>Timeline:</strong> Submit vendor profile Q1 2026; briefing Q2; survey Q3</li>
+                    <li><strong>Cost:</strong> Free for briefings; $15K–$50K for research sponsorship (optional)</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Forrester</h3>
+                <ul>
+                    <li><strong>Goal:</strong> Inclusion in Forrester Wave: AI Security & Privacy (2027 edition)</li>
+                    <li><strong>First Step:</strong> Vendor briefing submission via Forrester Vendor Portal</li>
+                    <li><strong>Contact:</strong> <a href="https://www.forrester.com/vendor/" target="_blank" class="ext-link">forrester.com/vendor</a></li>
+                    <li><strong>Key Analysts:</strong> Track analysts covering Zero Trust, AI Governance, Enterprise Apps</li>
+                    <li><strong>Strategy:</strong> Co-author content, participate in Forrester research surveys</li>
+                    <li><strong>Cost:</strong> Free briefings; $20K–$60K for sponsored research; consider after $5M ARR</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>IDC & Others</h3>
+                <ul>
+                    <li><strong>IDC:</strong> Submit to IDC MarketScape for AI Platforms — <a href="https://www.idc.com/vendor-relations" target="_blank" class="ext-link">idc.com/vendor-relations</a></li>
+                    <li><strong>G2:</strong> Build G2 profile immediately (free), collect customer reviews — <a href="https://sell.g2.com" target="_blank" class="ext-link">sell.g2.com</a>. Target G2 Leader status in "Private AI" category</li>
+                    <li><strong>Capterra:</strong> Enterprise software listings — <a href="https://capterra.com/vendors" target="_blank" class="ext-link">capterra.com</a></li>
+                    <li><strong>TrustRadius:</strong> B2B software reviews — <a href="https://www.trustradius.com/vendors" target="_blank" class="ext-link">trustradius.com</a></li>
+                    <li><strong>Peer insights:</strong> Gartner Peer Insights vendor program</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- TAB 5: EVENTS & CONFERENCES -->
+<div id="tab-events" class="tab-content">
+    <h2 class="page-title">Events & Conferences</h2>
+    <p class="page-subtitle">Comprehensive Conference Calendar 2026 — Speaking, Exhibiting & Networking Opportunities</p>
+
+    <div class="stat-grid">
+        <div class="stat-card"><div class="label">Target Conferences to Attend</div><div class="value">20+</div><div class="sub">Across 8 industry verticals</div></div>
+        <div class="stat-card"><div class="label">Speaking Slot Target</div><div class="value">12</div><div class="sub">Keynotes + panels 2026</div></div>
+        <div class="stat-card"><div class="label">Annual Events Budget</div><div class="value">$150K</div><div class="sub">Booth + travel + sponsorship</div></div>
+        <div class="stat-card"><div class="label">Avg Leads per Conference</div><div class="value">40–80</div><div class="sub">With booth + speaking</div></div>
+        <div class="stat-card"><div class="label">Lead-to-Demo Conversion</div><div class="value">15%</div><div class="sub">Conference leads (warm)</div></div>
+        <div class="stat-card"><div class="label">Expected Pipeline from Events</div><div class="value">$2M+</div><div class="sub">Annual qualified pipeline</div></div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>2026 Conference Calendar — Full List</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Conference</th><th>Date (2026 Est.)</th><th>Location</th><th>Audience</th><th>Booth Cost Est.</th><th>Attendance</th><th>Priority</th></tr></thead>
+                <tbody>
+                    <tr><td><a href="https://www.rsaconference.com" target="_blank" class="ext-link">RSA Conference</a></td><td>May 4–8</td><td>San Francisco, CA</td><td>CISOs, security professionals, 40,000+ attendees</td><td>$15,000–$45,000</td><td>40,000+</td><td><span class="tag tag-high">Must Attend</span></td></tr>
+                    <tr><td><a href="https://reinvent.awsevents.com" target="_blank" class="ext-link">AWS re:Invent</a></td><td>Nov 30–Dec 4</td><td>Las Vegas, NV</td><td>Cloud architects, CTOs, AWS partners, 65,000+ attendees</td><td>$20,000–$60,000</td><td>65,000+</td><td><span class="tag tag-high">Must Attend</span></td></tr>
+                    <tr><td><a href="https://www.himssconference.org" target="_blank" class="ext-link">HIMSS Global Health Conference</a></td><td>Mar 9–13</td><td>Las Vegas, NV</td><td>Healthcare CIOs, CMIOs, health IT executives, 40,000+</td><td>$12,000–$35,000</td><td>40,000+</td><td><span class="tag tag-high">Must Attend</span></td></tr>
+                    <tr><td><a href="https://money2020.com" target="_blank" class="ext-link">Money20/20 USA</a></td><td>Oct 25–28</td><td>Las Vegas, NV</td><td>Fintech, banking, payments executives, 11,000+</td><td>$10,000–$30,000</td><td>11,000+</td><td><span class="tag tag-high">Must Attend</span></td></tr>
+                    <tr><td><a href="https://www.microsoft.com/en-us/build" target="_blank" class="ext-link">Microsoft Build</a></td><td>May 19–22</td><td>Seattle, WA</td><td>Developers, architects, Microsoft partners</td><td>$5,000–$20,000</td><td>6,000+</td><td><span class="tag tag-high">High</span></td></tr>
+                    <tr><td><a href="https://www.gartner.com/en/conferences/na/data-analytics-us" target="_blank" class="ext-link">Gartner Data & AI Summit</a></td><td>Mar 16–18</td><td>Orlando, FL</td><td>CDOs, data scientists, analytics leaders, 3,000+</td><td>$8,000–$25,000</td><td>3,000+</td><td><span class="tag tag-high">High</span></td></tr>
+                    <tr><td><a href="https://www.black-hat.com" target="_blank" class="ext-link">Black Hat USA</a></td><td>Aug 1–6</td><td>Las Vegas, NV</td><td>Security researchers, CISOs, pen testers, 20,000+</td><td>$8,000–$25,000</td><td>20,000+</td><td><span class="tag tag-high">High</span></td></tr>
+                    <tr><td><a href="https://www.legaltech.com" target="_blank" class="ext-link">Legaltech / ILTA Tech</a></td><td>Jan 27–29</td><td>New York, NY</td><td>Law firm IT directors, legal tech professionals, 10,000+</td><td>$7,000–$22,000</td><td>10,000+</td><td><span class="tag tag-high">High</span></td></tr>
+                    <tr><td><a href="https://www.theconsumergoodsconference.com" target="_blank" class="ext-link">ABA Tech Show (Legal)</a></td><td>Apr 8–11</td><td>Chicago, IL</td><td>Attorneys, legal operations, bar association members</td><td>$5,000–$15,000</td><td>5,000+</td><td><span class="tag tag-high">High</span></td></tr>
+                    <tr><td><a href="https://gcn.com/events" target="_blank" class="ext-link">ACT-IAC Imagine Nation ELC</a></td><td>Oct 12–14</td><td>Washington, DC</td><td>Federal IT executives, CIOs, government contractors</td><td>$6,000–$18,000</td><td>3,000+</td><td><span class="tag tag-high">High</span></td></tr>
+                    <tr><td><a href="https://www.sxsw.com" target="_blank" class="ext-link">SXSW</a></td><td>Mar 6–14</td><td>Austin, TX</td><td>Tech innovators, startups, media, VCs</td><td>$5,000–$15,000</td><td>280,000+</td><td><span class="tag tag-med">Medium</span></td></tr>
+                    <tr><td><a href="https://www.mwcbarcelona.com" target="_blank" class="ext-link">MWC Barcelona</a></td><td>Feb 24–27</td><td>Barcelona, Spain</td><td>Telecom, enterprise mobility, IoT leaders</td><td>$15,000–$40,000</td><td>100,000+</td><td><span class="tag tag-med">Medium</span></td></tr>
+                    <tr><td><a href="https://www.ces.tech" target="_blank" class="ext-link">CES</a></td><td>Jan 6–9</td><td>Las Vegas, NV</td><td>Tech executives, media, investors</td><td>$10,000–$30,000</td><td>130,000+</td><td><span class="tag tag-med">Medium</span></td></tr>
+                    <tr><td><a href="https://cdao.world" target="_blank" class="ext-link">CDAO (Chief Data & AI Officer)</a></td><td>Sep 21–23</td><td>Various US cities</td><td>Chief Data Officers, AI leaders, data executives</td><td>$4,000–$12,000</td><td>2,000+</td><td><span class="tag tag-med">Medium</span></td></tr>
+                    <tr><td><a href="https://www.defenseone.com/events" target="_blank" class="ext-link">Defense One Tech Summit</a></td><td>Jun 15–16</td><td>Washington, DC</td><td>Defense officials, contractors, national security executives</td><td>$5,000–$15,000</td><td>1,500+</td><td><span class="tag tag-med">Medium</span></td></tr>
+                    <tr><td><a href="https://fintechsummit.co" target="_blank" class="ext-link">Fintech Summit Chicago</a></td><td>May 13–14</td><td>Chicago, IL</td><td>Banking, insurance, fintech executives</td><td>$3,000–$10,000</td><td>2,500+</td><td><span class="tag tag-med">Medium</span></td></tr>
+                    <tr><td><a href="https://www.pharmavoice.com/events" target="_blank" class="ext-link">Bio-IT World</a></td><td>Apr 28–30</td><td>Boston, MA</td><td>Pharma IT, biotech data scientists, life sciences CIOs</td><td>$6,000–$18,000</td><td>5,000+</td><td><span class="tag tag-med">Medium</span></td></tr>
+                    <tr><td><a href="https://www.manufacturingtech.org" target="_blank" class="ext-link">IMTS (Int'l Manufacturing Technology Show)</a></td><td>Sep 14–19</td><td>Chicago, IL</td><td>Manufacturing executives, plant managers, automation leaders</td><td>$8,000–$20,000</td><td>90,000+</td><td><span class="tag tag-med">Medium</span></td></tr>
+                    <tr><td><a href="https://www.educause.edu/annual-conference" target="_blank" class="ext-link">EDUCAUSE Annual Conference</a></td><td>Oct 6–9</td><td>Anaheim, CA</td><td>Higher education IT leaders, CIOs, edtech professionals</td><td>$4,000–$12,000</td><td>8,000+</td><td><span class="tag tag-low">Lower</span></td></tr>
+                    <tr><td><a href="https://www.futurecom.com.br" target="_blank" class="ext-link">Futurecom (Latin America)</a></td><td>Oct 5–8</td><td>São Paulo, Brazil</td><td>Telecom & enterprise IT leaders in Latin America</td><td>$5,000–$15,000</td><td>25,000+</td><td><span class="tag tag-low">Lower</span></td></tr>
+                    <tr><td><a href="https://events.economist.com/innovation-summit/" target="_blank" class="ext-link">Economist Innovation Summit</a></td><td>Nov (TBD)</td><td>London, UK</td><td>Global C-suite executives, policymakers</td><td>$3,000–$8,000</td><td>1,000+</td><td><span class="tag tag-low">Lower</span></td></tr>
+                    <tr><td><a href="https://www.nasscom.in/events" target="_blank" class="ext-link">NASSCOM Technology Leadership Forum</a></td><td>Feb 16–18</td><td>Mumbai, India</td><td>Tech leaders, IT services executives, India market entry</td><td>$5,000–$15,000</td><td>7,000+</td><td><span class="tag tag-low">Lower</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Speaking Opportunities Strategy</div>
+        <div class="two-col">
+            <div class="card">
+                <h3>Talk Topics That Get Accepted</h3>
+                <ul>
+                    <li>"The Zero-Exposure AI Framework: A New Standard for Enterprise Deployments"</li>
+                    <li>"Why 91% of Fortune 500 Ban Public AI — And What They Use Instead" (data-backed, non-promotional)</li>
+                    <li>"AI Governance Without Sacrifice: Deploying High-Performance Private AI in Regulated Industries"</li>
+                    <li>"From HIPAA Headache to AI Enablement: A Practical Guide for Healthcare CIOs"</li>
+                    <li>"The $4.88M Risk: Building Your AI Security Architecture Before the Breach"</li>
+                    <li>"Panel: AI in Financial Services — Balancing Innovation and Compliance" (apply as panelist)</li>
+                    <li>"Workshop: Build Your Private AI Strategy in 90 Minutes" (half-day pre-conference)</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Speaking Application Process</h3>
+                <ul>
+                    <li><strong>Timeline:</strong> Most CFPs (Call for Papers) open 4–6 months before event; apply immediately when open</li>
+                    <li><strong>RSA 2026 CFP:</strong> Opens ~Sep 2025 — <a href="https://www.rsaconference.com/speak" target="_blank" class="ext-link">rsaconference.com/speak</a></li>
+                    <li><strong>HIMSS 2026 CFP:</strong> Opens ~Jul 2025 — <a href="https://www.himss.org/cfp" target="_blank" class="ext-link">himss.org/cfp</a></li>
+                    <li><strong>Gartner Summit:</strong> Invite analysts to brief first; speaking follows analyst relationship</li>
+                    <li><strong>Paid Speaking Alternative:</strong> Sponsor a session for $5K–$20K — guaranteed slot without CFP process</li>
+                    <li><strong>Speaker Bureau:</strong> List on All American Speakers Bureau (<a href="https://www.allamericanspeakers.com" target="_blank" class="ext-link">allamericanspeakers.com</a>) for inbound requests</li>
+                    <li><strong>Podcast Circuit:</strong> Target 24 podcast appearances/year as precursor to live speaking credibility</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- TAB 6: PARTNERSHIPS & CHANNELS -->
+<div id="tab-partners" class="tab-content">
+    <h2 class="page-title">Partnerships & Channel Strategy</h2>
+    <p class="page-subtitle">Cloud Marketplaces, System Integrators, MSP/Resellers, Technology Partners & OEM</p>
+
+    <div class="stat-grid">
+        <div class="stat-card"><div class="label">AWS Marketplace Annual GMV</div><div class="value">$15B+</div><div class="sub">Enterprise software sales</div></div>
+        <div class="stat-card"><div class="label">Channel Revenue Target (2026)</div><div class="value">35%</div><div class="sub">Of total revenue via partners</div></div>
+        <div class="stat-card"><div class="label">Target SI Partnerships</div><div class="value">5</div><div class="sub">Big4 + mid-tier integrators</div></div>
+        <div class="stat-card"><div class="label">MSP/Reseller Target</div><div class="value">50</div><div class="sub">Active resellers by Q4 2026</div></div>
+        <div class="stat-card"><div class="label">Partner Revenue Multiplier</div><div class="value">4–6x</div><div class="sub">vs. direct sales investment</div></div>
+        <div class="stat-card"><div class="label">Marketplace Lead Cost</div><div class="value">$0</div><div class="sub">Organic marketplace discovery</div></div>
+    </div>
+
+    <div class="two-col">
+        <div class="chart-card">
+            <h3>Target Channel Mix — Revenue Contribution</h3>
+            <div class="chart-container">
+                <canvas id="channelPieChart"></canvas>
+            </div>
+        </div>
+        <div class="section" style="margin-bottom:0">
+            <div class="section-title"><span class="dot"></span>Cloud Marketplace Strategy</div>
+            <div class="card">
+                <h3>AWS, Azure & GCP Marketplace Listings</h3>
+                <ul>
+                    <li><strong>AWS Marketplace:</strong> List Private GPT as SaaS listing + AMI (Amazon Machine Image). Apply at <a href="https://aws.amazon.com/marketplace/management/tour/" target="_blank" class="ext-link">AWS Marketplace Management Portal</a>. AWS takes 3–8% transaction fee. Private Offers for enterprise deals. AWS ISV Accelerate program provides co-sell support.</li>
+                    <li><strong>Azure Marketplace:</strong> List as Azure Managed Application + SaaS offer. Apply via <a href="https://partner.microsoft.com/en-us/marketplace/" target="_blank" class="ext-link">Microsoft Partner Center</a>. Microsoft IP Co-Sell status unlocks Microsoft field sales team referrals. Azure Consumption Commitment (MACC) eligible deals are 3x easier to close.</li>
+                    <li><strong>GCP Marketplace:</strong> List at <a href="https://cloud.google.com/marketplace/docs/partners" target="_blank" class="ext-link">Google Cloud Partner Advantage</a>. GCP Marketplace buyers can use committed spend. Growing enterprise adoption especially in regulated industries.</li>
+                    <li><strong>Red Hat Marketplace:</strong> For government/defense customers who standardize on RHEL/OpenShift — <a href="https://marketplace.redhat.com/en-us/documentation/partner" target="_blank" class="ext-link">Red Hat Partner Connect</a></li>
+                    <li><strong>Timeline:</strong> Q1: Start AWS listing process (4–8 weeks); Q2: Azure listing; Q3: GCP listing</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>System Integrator (SI) Partnerships</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>SI Partner</th><th>Focus</th><th>Why Partner</th><th>Entry Point</th><th>Revenue Potential</th></tr></thead>
+                <tbody>
+                    <tr><td><strong>Deloitte</strong></td><td>Enterprise transformation, government, finance</td><td>Deloitte has AI practices in every regulated vertical; they need private AI tooling for client projects</td><td>Deloitte Ventures partner program — <a href="https://www2.deloitte.com/us/en/pages/consulting/topics/technology-alliances.html" target="_blank" class="ext-link">Deloitte Alliance</a></td><td>$500K–$2M/yr via Deloitte-referred deals</td></tr>
+                    <tr><td><strong>Accenture</strong></td><td>AI transformation, healthcare, banking</td><td>Accenture's AI practice deploys AI at 1,000+ enterprises; private AI is a gap in their toolkit</td><td>Accenture Ventures / AI Ecosystem Program — <a href="https://www.accenture.com/us-en/about/ventures" target="_blank" class="ext-link">Accenture Ventures</a></td><td>$750K–$3M/yr via Accenture-led deals</td></tr>
+                    <tr><td><strong>IBM Consulting</strong></td><td>Hybrid cloud, government, regulated industries</td><td>IBM watsonx ecosystem — Private AI Global as complementary private deployment layer</td><td>IBM PartnerPlus Program — <a href="https://www.ibm.com/partnerplus" target="_blank" class="ext-link">ibm.com/partnerplus</a></td><td>$400K–$1.5M/yr via IBM-led government deals</td></tr>
+                    <tr><td><strong>Booz Allen Hamilton</strong></td><td>Defense, intelligence, federal government</td><td>Primary AI contractor for DoD/IC — need ITAR/classified-safe AI solutions</td><td>Direct BD outreach to Booz Allen AI team in Tysons, VA</td><td>$1M–$5M/yr via federal contracts</td></tr>
+                    <tr><td><strong>Leidos</strong></td><td>Defense, intelligence, health IT</td><td>Major federal AI contracts — need sovereign/air-gapped AI capability</td><td>Direct BD outreach + defense conference meetings</td><td>$500K–$2M/yr via federal contracts</td></tr>
+                    <tr><td><strong>Cognizant</strong></td><td>Healthcare IT, banking, manufacturing</td><td>Strong vertical practices in top 3 Private AI target industries</td><td>Cognizant Partner Program — <a href="https://www.cognizant.com/us/en/alliances" target="_blank" class="ext-link">Cognizant Alliances</a></td><td>$300K–$1M/yr referral revenue</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>MSP & Reseller Program</div>
+        <div class="two-col">
+            <div class="card">
+                <h3>MSP Partner Program Structure</h3>
+                <ul>
+                    <li><strong>Tier 1 — Authorized Reseller:</strong> 15% commission on first-year license; co-branded materials; online training; min 1 deal/quarter</li>
+                    <li><strong>Tier 2 — Gold Partner:</strong> 20% commission; dedicated channel manager; lead sharing; joint marketing fund ($2K/yr); min 3 deals/quarter</li>
+                    <li><strong>Tier 3 — Platinum Partner:</strong> 25% commission; co-sell support; custom integration assistance; $5K MDF; featured in partner directory</li>
+                    <li><strong>Target MSP Types:</strong> Healthcare IT MSPs, legal technology firms, financial services IT shops, cybersecurity MSSPs</li>
+                    <li><strong>Recruitment Channels:</strong> CompTIA ChannelCon, IT Nation Connect (ConnectWise), Pax8 marketplace for MSPs</li>
+                    <li><strong>Partner Portal:</strong> Build portal using PartnerStack (<a href="https://partnerstack.com" target="_blank" class="ext-link">partnerstack.com</a>) or Allbound (<a href="https://allbound.com" target="_blank" class="ext-link">allbound.com</a>)</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Technology Partnerships & OEM</h3>
+                <ul>
+                    <li><strong>Epic Systems (Healthcare EHR):</strong> Integration partnership for HIPAA-compliant AI within Epic — <a href="https://appmarket.epic.com" target="_blank" class="ext-link">Epic App Market</a>. Epic serves 78% of US patient records.</li>
+                    <li><strong>Salesforce AppExchange:</strong> List Private GPT integration for enterprise CRM users — <a href="https://partners.salesforce.com" target="_blank" class="ext-link">Salesforce Partner Portal</a></li>
+                    <li><strong>ServiceNow Store:</strong> Workflow automation integration — <a href="https://store.servicenow.com/sn_appstore_store.do" target="_blank" class="ext-link">ServiceNow Store</a></li>
+                    <li><strong>Microsoft Teams App Store:</strong> Teams integration listing for enterprise users — <a href="https://appsource.microsoft.com" target="_blank" class="ext-link">Microsoft AppSource</a></li>
+                    <li><strong>OEM Opportunity:</strong> White-label Private AI Global platform for large SIs and ISVs. Revenue-share model. Target 3 OEM partners by Q4 2026. Each OEM can generate $500K–$5M annually.</li>
+                    <li><strong>Hardware OEM:</strong> Partner with HPE, Dell, Lenovo for pre-configured Private AI appliances — "AI-in-a-box" for enterprise customers</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- TAB 7: SALES & OUTREACH -->
+<div id="tab-sales" class="tab-content">
+    <h2 class="page-title">Sales & Outreach Strategy</h2>
+    <p class="page-subtitle">Cold Email Templates, LinkedIn Scripts, ABM for Fortune 500, SDR Build-Out & Sales Tools</p>
+
+    <div class="stat-grid">
+        <div class="stat-card"><div class="label">Target Pipeline Q4 2026</div><div class="value">$10M+</div><div class="sub">Qualified enterprise pipeline</div></div>
+        <div class="stat-card"><div class="label">Cold Email Reply Rate Target</div><div class="value">8–12%</div><div class="sub">Industry avg: 1–3%</div></div>
+        <div class="stat-card"><div class="label">LinkedIn InMail Accept Rate</div><div class="value">20–35%</div><div class="sub">Personalized connection requests</div></div>
+        <div class="stat-card"><div class="label">ABM Target Accounts</div><div class="value">500</div><div class="sub">Fortune 1000 + mid-market</div></div>
+        <div class="stat-card"><div class="label">SDR Team Target (Q3 2026)</div><div class="value">3 SDRs</div><div class="sub">50 outreach touches/day each</div></div>
+        <div class="stat-card"><div class="label">Avg Deal Close Time</div><div class="value">45–90</div><div class="sub">Days from first touch to close</div></div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Cold Email Templates</div>
+        <div class="two-col">
+            <div class="card">
+                <h3>Template 1 — Healthcare CISO / CIO</h3>
+                <ul>
+                    <li><strong>Subject:</strong> HIPAA + AI: How [Hospital Name] is solving this in 2026</li>
+                    <li><strong>Opening:</strong> Hi [First Name], I noticed [Hospital/Health System] has been expanding its clinical AI initiatives — impressive work.</li>
+                    <li><strong>Problem:</strong> Most healthcare CIOs I talk with hit the same wall: strong AI ROI opportunity, but HIPAA compliance makes every vendor a risk. 78% of health systems can't use public AI tools for anything touching patient data.</li>
+                    <li><strong>Solution:</strong> We built Private AI Global specifically for this. Our Zero-Exposure Architecture™ means AI runs entirely within your infrastructure — patient data never touches our servers or any external cloud. HIPAA-compliant by design, ISO 27001 certified, starting at $999 (not $50K/year SaaS).</li>
+                    <li><strong>Social Proof:</strong> 50+ enterprise deployments, 98% retention rate. [Regional hospital name] went from "we can't use AI" to full clinical deployment in 14 days.</li>
+                    <li><strong>CTA:</strong> Would a 15-minute call this week make sense? No pitch — just want to understand your current AI roadmap.</li>
+                    <li><strong>Signature:</strong> [Name], Private AI Global | info@PrivateAIglobal.com | +1 (346) 515-0361 | privateaiglobal.com</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Template 2 — Law Firm Managing Partner / CTO</h3>
+                <ul>
+                    <li><strong>Subject:</strong> AI for [Firm Name] — without the attorney-client privilege risk</li>
+                    <li><strong>Opening:</strong> Hi [First Name], most law firms I speak with are in one of two camps: they've banned AI entirely (citing privilege concerns), or they're using it and hoping no one notices.</li>
+                    <li><strong>Problem:</strong> There's a third path. The attorney-client privilege question with tools like ChatGPT is legitimate — any data submitted may be used to train future models, and privilege could be waived.</li>
+                    <li><strong>Solution:</strong> Private AI Global deploys entirely within your firm's infrastructure. No data leaves. No training on your case files. SecureRAG™ lets attorneys query your entire document library securely — like having a photographic memory for every case you've ever worked.</li>
+                    <li><strong>Proof:</strong> Three AmLaw 200 firms deployed with us in 2025. Document review time dropped 70%. Billing rate impact: attorneys freed for higher-value work.</li>
+                    <li><strong>CTA:</strong> Can I send you a 4-minute video demo specific to legal workflows? No forms, no spam — just [firstname]@[firm].com and I'll send it directly.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>LinkedIn Outreach Scripts</div>
+        <div class="two-col">
+            <div class="card">
+                <h3>Connection Request Note (300 char max)</h3>
+                <ul>
+                    <li><strong>Version A (Comment on content):</strong> "Hi [Name] — really thought-provoking post on AI governance in banking. We're working on the exact problem you described at Private AI Global. Would love to connect and exchange ideas."</li>
+                    <li><strong>Version B (Shared interest):</strong> "Hi [Name] — fellow [Healthcare AI / RegTech / LegalTech] person here. We built an on-premise AI platform specifically for HIPAA/regulated industries. Thought your work at [Company] would resonate — connecting."</li>
+                    <li><strong>Version C (Direct):</strong> "Hi [Name] — I lead Private AI Global. We help enterprises in [industry] deploy AI without data privacy risk. 50+ deployments, 98% retention. Would be great to connect."</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Follow-Up Message After Connection</h3>
+                <ul>
+                    <li><strong>Wait:</strong> 3–5 days after connection accepts before sending message</li>
+                    <li><strong>Message:</strong> "Thanks for connecting, [Name]! Quick question — is AI data privacy top of mind for [Company] right now, or is it more of a 'future problem'? I ask because we're seeing a split: some CISOs are proactively solving this now, others are waiting for an incident. Curious where [Company] sits."</li>
+                    <li><strong>Goal:</strong> Start a conversation, not pitch immediately. 70% of LinkedIn deals start with a genuine exchange before a demo is requested.</li>
+                    <li><strong>If reply is positive:</strong> "Love the context. Would it make sense to hop on a 15-min call? I can show you what [Company in same industry] is doing with our platform — might be relevant."</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Account-Based Marketing (ABM) — Fortune 500 Strategy</div>
+        <div class="highlight-box">
+            <strong>ABM Approach:</strong> Identify 500 target accounts in regulated industries with 500+ employees. Assign each to a Tier (1=highest value, 3=lowest). Tier 1 accounts (top 50) receive fully personalized 1:1 campaigns. Tier 2 (100 accounts) receive 1:few industry-segmented campaigns. Tier 3 (350 accounts) receive 1:many automated campaigns. Tools: 6sense (<a href="https://6sense.com" target="_blank" class="ext-link">6sense.com</a>) for intent data, Demandbase (<a href="https://www.demandbase.com" target="_blank" class="ext-link">demandbase.com</a>) for ABM orchestration, LinkedIn ABM targeting.
+        </div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>ABM Tier</th><th>Accounts</th><th>Personalization Level</th><th>Tactics</th><th>Budget/Account</th><th>Expected Pipeline</th></tr></thead>
+                <tbody>
+                    <tr><td>Tier 1 — Named Accounts</td><td>50</td><td>1:1 fully personalized</td><td>Custom landing pages, personalized video (Vidyard), direct mail, dedicated AE, executive dinners, bespoke research reports</td><td>$1,500–$3,000</td><td>$5M–$8M</td></tr>
+                    <tr><td>Tier 2 — Industry Segments</td><td>100</td><td>1:few by industry</td><td>Industry-specific content, LinkedIn campaigns, webinars, SDR outreach sequences, case studies by vertical</td><td>$400–$800</td><td>$2M–$4M</td></tr>
+                    <tr><td>Tier 3 — Broad Enterprise</td><td>350</td><td>1:many automated</td><td>Marketing automation, retargeting, email nurture, LinkedIn matched audiences, content syndication</td><td>$100–$200</td><td>$500K–$1.5M</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Sales Tools Stack</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Category</th><th>Tool</th><th>Purpose</th><th>Cost/Month</th><th>URL</th></tr></thead>
+                <tbody>
+                    <tr><td>CRM</td><td>HubSpot Sales Hub</td><td>Pipeline management, deal tracking, email sequences</td><td>$450/mo (3 seats)</td><td><a href="https://hubspot.com" target="_blank" class="ext-link">hubspot.com</a></td></tr>
+                    <tr><td>Sales Intelligence</td><td>Apollo.io</td><td>Contact database, email finding, sequencing</td><td>$299/mo</td><td><a href="https://apollo.io" target="_blank" class="ext-link">apollo.io</a></td></tr>
+                    <tr><td>Intent Data</td><td>6sense or Bombora</td><td>Identify accounts researching private AI topics</td><td>$1,500–$3,000/mo</td><td><a href="https://6sense.com" target="_blank" class="ext-link">6sense.com</a></td></tr>
+                    <tr><td>LinkedIn Sales Nav</td><td>LinkedIn Sales Navigator</td><td>Advanced prospect search + InMail + CRM sync</td><td>$99/mo/seat</td><td><a href="https://business.linkedin.com/sales-solutions" target="_blank" class="ext-link">LinkedIn SN</a></td></tr>
+                    <tr><td>Video Outreach</td><td>Vidyard</td><td>Personalized 1-min video messages for Tier 1 ABM</td><td>$150/mo</td><td><a href="https://vidyard.com" target="_blank" class="ext-link">vidyard.com</a></td></tr>
+                    <tr><td>Proposal / CPQ</td><td>PandaDoc</td><td>Beautiful proposals, e-signatures, contract management</td><td>$49/mo/seat</td><td><a href="https://pandadoc.com" target="_blank" class="ext-link">pandadoc.com</a></td></tr>
+                    <tr><td>Conversation Intel</td><td>Gong.io</td><td>Record, transcribe, analyze sales calls for coaching</td><td>$1,200/mo (3 seats)</td><td><a href="https://gong.io" target="_blank" class="ext-link">gong.io</a></td></tr>
+                    <tr><td>Email Deliverability</td><td>Lemlist</td><td>Cold email with deliverability tools + personalization</td><td>$99/mo</td><td><a href="https://lemlist.com" target="_blank" class="ext-link">lemlist.com</a></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- TAB 8: TRAINING & BOOKS -->
+<div id="tab-training" class="tab-content">
+    <h2 class="page-title">Training & Books Strategy</h2>
+    <p class="page-subtitle">Online Course Platforms, Corporate Training, Book Marketing & University Partnerships</p>
+
+    <div class="stat-grid">
+        <div class="stat-card"><div class="label">Training Rate</div><div class="value">$150/hr</div><div class="sub">5-person minimum per session</div></div>
+        <div class="stat-card"><div class="label">Udemy Market Size</div><div class="value">$1.1B</div><div class="sub">Annual platform revenue</div></div>
+        <div class="stat-card"><div class="label">Corporate Training Target (2026)</div><div class="value">200</div><div class="sub">Corporate training engagements</div></div>
+        <div class="stat-card"><div class="label">Training Revenue Target</div><div class="value">$750K</div><div class="sub">From workshops + programs</div></div>
+        <div class="stat-card"><div class="label">Book Revenue Target</div><div class="value">$100K</div><div class="sub">Amazon KDP + direct sales</div></div>
+        <div class="stat-card"><div class="label">University Partnerships Goal</div><div class="value">5</div><div class="sub">By Q3 2026</div></div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Workshop Offerings</div>
+        <div class="three-col">
+            <div class="price-card">
+                <h4>Workshop 1</h4>
+                <div class="price">AI Fundamentals</div>
+                <div class="price-sub">1-Day Workshop</div>
+                <div class="price-desc">Introduction to AI, LLMs, and practical applications for business. No coding required. Perfect for executive and management teams. Min 5 attendees × $150/hr × 8 hrs = $6,000/group.</div>
+            </div>
+            <div class="price-card featured">
+                <h4>Workshop 2</h4>
+                <div class="price">Building AI Agents</div>
+                <div class="price-sub">1-Day Workshop</div>
+                <div class="price-desc">Hands-on AI agent development for technical teams. Build real automation agents during the session. Min 5 attendees × $150/hr × 8 hrs = $6,000/group. Most popular workshop.</div>
+            </div>
+            <div class="price-card">
+                <h4>Workshop 3</h4>
+                <div class="price">AI Automation Mastery</div>
+                <div class="price-sub">1-Day Workshop</div>
+                <div class="price-desc">Advanced business process automation using AI. Connect tools, build workflows, automate repetitive tasks. For operations and IT teams. $6,000/group minimum.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Online Course Platform Strategy</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Platform</th><th>Audience</th><th>Revenue Model</th><th>Typical Earnings</th><th>Effort to Launch</th><th>Priority</th></tr></thead>
+                <tbody>
+                    <tr><td><a href="https://www.udemy.com/teaching/" target="_blank" class="ext-link">Udemy</a></td><td>Self-paced learners worldwide, 67M+ students</td><td>Revenue share (37% instructor cut on organic; 97% for own-traffic sales)</td><td>$2K–$20K/course/month for popular AI courses</td><td>Medium (record + upload)</td><td><span class="tag tag-high">P1</span></td></tr>
+                    <tr><td><a href="https://www.linkedin.com/learning/" target="_blank" class="ext-link">LinkedIn Learning</a></td><td>Business professionals, enterprise licenses</td><td>Licensing deal with LinkedIn (B2B oriented)</td><td>$10K–$100K/course/year from enterprise licenses</td><td>High (application + review process)</td><td><span class="tag tag-high">P1</span></td></tr>
+                    <tr><td><a href="https://www.coursera.org/business/partners" target="_blank" class="ext-link">Coursera for Business</a></td><td>University students + enterprise teams</td><td>Revenue share; enterprise licensing</td><td>$5K–$50K/course/year + enterprise deals</td><td>High (university partnership preferred)</td><td><span class="tag tag-med">P2</span></td></tr>
+                    <tr><td><a href="https://learn.microsoft.com/en-us/training/partners/" target="_blank" class="ext-link">Microsoft Learn</a></td><td>Azure/Microsoft ecosystem IT professionals</td><td>Co-branded content; partner visibility</td><td>Lead generation; no direct revenue but massive visibility</td><td>Medium (partner application)</td><td><span class="tag tag-med">P2</span></td></tr>
+                    <tr><td><a href="https://aws.amazon.com/training/partner-training/" target="_blank" class="ext-link">AWS Training & Cert</a></td><td>AWS ecosystem developers and architects</td><td>AWS Authorized Instructor program</td><td>Premium rates for AWS-adjacent training</td><td>Medium (authorization required)</td><td><span class="tag tag-med">P2</span></td></tr>
+                    <tr><td><a href="https://teachable.com" target="_blank" class="ext-link">Teachable (Own Platform)</a></td><td>Own audience via direct marketing</td><td>100% revenue kept (minus platform fee)</td><td>Depends on list size; $5K–$50K/course launch</td><td>Low (host yourself)</td><td><span class="tag tag-med">P2</span></td></tr>
+                    <tr><td><a href="https://maven.com" target="_blank" class="ext-link">Maven</a></td><td>B2B professional cohort learning</td><td>Revenue share; premium pricing for live cohorts</td><td>$500–$3,000/student for live courses</td><td>Low (application process)</td><td><span class="tag tag-low">P3</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Corporate Training Partnerships</div>
+        <div class="two-col">
+            <div class="card">
+                <h3>Corporate Training Companies to Partner With</h3>
+                <ul>
+                    <li><strong>New Horizons Computer Learning Centers:</strong> Largest independent IT training company; they deliver vendor training in 300+ locations — <a href="https://www.newhorizons.com/partners" target="_blank" class="ext-link">New Horizons Instructor Partnerships</a></li>
+                    <li><strong>Global Knowledge (Skillsoft):</strong> Enterprise IT training leader; 4,500+ courses, Fortune 500 clients — <a href="https://www.globalknowledge.com/en-us/courses/vendor-partnerships" target="_blank" class="ext-link">Global Knowledge Partnerships</a></li>
+                    <li><strong>SANS Institute:</strong> Cybersecurity training leader; ideal for AI security training — <a href="https://www.sans.org/partnerships/" target="_blank" class="ext-link">SANS Partnerships</a></li>
+                    <li><strong>Dale Carnegie Training:</strong> Leadership/executive training with 200+ corporate clients — bundle AI fundamentals with leadership programs</li>
+                    <li><strong>Corporate Executive Board (Gartner):</strong> Benchmark research + training for executives — Gartner HR/L&D division</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>University & Academic Partnerships</h3>
+                <ul>
+                    <li><strong>University of Houston:</strong> Local Houston connection; CE department for corporate programs — <a href="https://www.uh.edu/professional-development/" target="_blank" class="ext-link">UH Professional Development</a></li>
+                    <li><strong>Rice University — Jones School:</strong> Executive education program; MBA students ideal for AI Agents workshop — <a href="https://business.rice.edu/execed" target="_blank" class="ext-link">Rice ExecEd</a></li>
+                    <li><strong>Texas A&M:</strong> Engineering + business school AI curriculum development — <a href="https://engineering.tamu.edu/research/centers.html" target="_blank" class="ext-link">TAMU Engineering</a></li>
+                    <li><strong>Harvard Business School Online:</strong> Co-brand content with HBS for enterprise training credibility</li>
+                    <li><strong>Georgia Tech Professional Education:</strong> AI and ML certificate programs — ideal partnership for online content</li>
+                    <li><strong>Model:</strong> Revenue share 50/50 on all enrolled students referred by university partner</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Book Marketing Strategy</div>
+        <div class="two-col">
+            <div class="card">
+                <h3>Amazon KDP & Publishing Strategy</h3>
+                <ul>
+                    <li><strong>Book 1:</strong> "The Private AI Playbook: Deploying Secure AI in Regulated Enterprises" — 250 pages, $29.99 print / $14.99 Kindle / FREE PDF giveaway version as lead magnet</li>
+                    <li><strong>Book 2:</strong> "AI Agents Unleashed: A Non-Technical Guide to Enterprise Automation" — business audience, $24.99</li>
+                    <li><strong>Book 3:</strong> "Zero-Exposure: The Definitive Guide to AI Data Privacy" — CTO/CISO technical audience, $39.99</li>
+                    <li><strong>Amazon KDP:</strong> Self-publish at <a href="https://kdp.amazon.com" target="_blank" class="ext-link">kdp.amazon.com</a> — 70% royalty on Kindle $2.99–$9.99; 35% on higher prices</li>
+                    <li><strong>Bulk Sales:</strong> Target corporate bulk orders (10+ copies) for conference giveaways and training programs</li>
+                    <li><strong>Audiobook:</strong> Publish on Audible/ACX — growing segment, especially for executive commuter audience</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Book Launch & Marketing Tactics</h3>
+                <ul>
+                    <li><strong>Pre-Launch:</strong> Build launch team of 100+ readers who get early access in exchange for Day 1 Amazon reviews</li>
+                    <li><strong>Launch Day Blitz:</strong> Email entire list, LinkedIn + social push, ask all partners to share — goal: #1 New Release in "Business AI" category</li>
+                    <li><strong>Amazon Optimization:</strong> A+ content, competitive keywords in title/subtitle/7 keywords, author central profile</li>
+                    <li><strong>PR Strategy:</strong> Pitch book to Forbes, HBR, Fast Company for excerpt features; reach editors 8–12 weeks pre-launch</li>
+                    <li><strong>Podcast Book Tour:</strong> 20 podcast appearances in 30-day launch window; every host gets 5 free copies for their audience</li>
+                    <li><strong>BookBub:</strong> Submit for Featured Deal after accumulating 25+ reviews — can generate 1,000–10,000 downloads/day</li>
+                    <li><strong>Business Insider / Inc. Excerpt:</strong> Offer exclusive excerpt to Business Insider, Inc., Fast Company for reach</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- TAB 9: BUDGET & ROI -->
+<div id="tab-budget" class="tab-content">
+    <h2 class="page-title">Budget & ROI Analysis</h2>
+    <p class="page-subtitle">Marketing Budget Allocation, ROI Projections, Customer Acquisition Cost & Revenue Forecasts</p>
+
+    <div class="stat-grid">
+        <div class="stat-card"><div class="label">Total 2026 Marketing Budget</div><div class="value">$600K</div><div class="sub">Across all channels</div></div>
+        <div class="stat-card"><div class="label">Target Marketing ROI</div><div class="value">12–22x</div><div class="sub">$7.4M–$13.35M revenue</div></div>
+        <div class="stat-card"><div class="label">Target CAC (Corporate Tier)</div><div class="value">$3,500</div><div class="sub">For $24,998 deal = 7x return</div></div>
+        <div class="stat-card"><div class="label">Customer LTV (3-Year)</div><div class="value">$42K</div><div class="sub">License + $3K/mo maintenance avg</div></div>
+        <div class="stat-card"><div class="label">LTV:CAC Target Ratio</div><div class="value">12:1</div><div class="sub">Excellent = 3:1+</div></div>
+        <div class="stat-card"><div class="label">Revenue Target 2026</div><div class="value">$5M</div><div class="sub">Conservative projection</div></div>
+    </div>
+
+    <div class="two-col">
+        <div class="chart-card">
+            <h3>Annual Marketing Budget Allocation by Channel</h3>
+            <div class="chart-container">
+                <canvas id="budgetDoughnutChart"></canvas>
+            </div>
+        </div>
+        <div class="chart-card">
+            <h3>Revenue Projections 2026–2028 ($M)</h3>
+            <div class="chart-container">
+                <canvas id="revenueProjectionChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>12-Month Marketing Budget Breakdown</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Channel / Category</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th><th>Annual Total</th><th>% of Budget</th></tr></thead>
+                <tbody>
+                    <tr><td>LinkedIn Advertising & ABM</td><td>$25,000</td><td>$30,000</td><td>$32,000</td><td>$33,000</td><td>$120,000</td><td>20%</td></tr>
+                    <tr><td>Events & Conferences (booth + travel)</td><td>$20,000</td><td>$35,000</td><td>$45,000</td><td>$50,000</td><td>$150,000</td><td>25%</td></tr>
+                    <tr><td>PR & Analyst Relations</td><td>$20,000</td><td>$20,000</td><td>$20,000</td><td>$20,000</td><td>$80,000</td><td>13%</td></tr>
+                    <tr><td>Content Marketing & SEO</td><td>$12,000</td><td>$15,000</td><td>$16,000</td><td>$17,000</td><td>$60,000</td><td>10%</td></tr>
+                    <tr><td>Google PPC & SEM</td><td>$12,000</td><td>$15,000</td><td>$16,000</td><td>$17,000</td><td>$60,000</td><td>10%</td></tr>
+                    <tr><td>SDR Salaries & Outbound Tools</td><td>$10,000</td><td>$15,000</td><td>$18,000</td><td>$17,000</td><td>$60,000</td><td>10%</td></tr>
+                    <tr><td>Channel Partner Development</td><td>$8,000</td><td>$10,000</td><td>$12,000</td><td>$10,000</td><td>$40,000</td><td>7%</td></tr>
+                    <tr><td>Training & Book Marketing</td><td>$6,000</td><td>$8,000</td><td>$8,000</td><td>$8,000</td><td>$30,000</td><td>5%</td></tr>
+                    <tr><td><strong>TOTAL</strong></td><td><strong>$113,000</strong></td><td><strong>$148,000</strong></td><td><strong>$167,000</strong></td><td><strong>$172,000</strong></td><td><strong>$600,000</strong></td><td><strong>100%</strong></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>ROI Projections by Channel</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Channel</th><th>Annual Spend</th><th>Leads Generated</th><th>Close Rate</th><th>Avg Deal</th><th>Revenue</th><th>ROI</th></tr></thead>
+                <tbody>
+                    <tr><td>Channel Partnerships (SI/MSP)</td><td>$40,000</td><td>500–1,000</td><td>8%</td><td>$14,998</td><td>$2M–$4M</td><td><span class="tag tag-high">50–100x</span></td></tr>
+                    <tr><td>Events & Conferences</td><td>$150,000</td><td>200–400</td><td>12%</td><td>$14,998</td><td>$1.2M–$2M</td><td><span class="tag tag-high">8–13x</span></td></tr>
+                    <tr><td>LinkedIn Advertising & ABM</td><td>$120,000</td><td>300–500</td><td>10%</td><td>$14,998</td><td>$1.5M–$2.5M</td><td><span class="tag tag-high">12–21x</span></td></tr>
+                    <tr><td>Content Marketing & SEO</td><td>$60,000</td><td>400–600</td><td>6%</td><td>$9,998</td><td>$800K–$1.2M</td><td><span class="tag tag-high">13–20x</span></td></tr>
+                    <tr><td>Google PPC</td><td>$60,000</td><td>250–400</td><td>6%</td><td>$9,998</td><td>$600K–$1M</td><td><span class="tag tag-med">10–17x</span></td></tr>
+                    <tr><td>PR & Analyst Relations</td><td>$80,000</td><td>150–250</td><td>8%</td><td>$14,998</td><td>$500K–$1M</td><td><span class="tag tag-med">6–12x</span></td></tr>
+                    <tr><td>Email & Outbound SDR</td><td>$60,000</td><td>200–350</td><td>7%</td><td>$9,998</td><td>$500K–$900K</td><td><span class="tag tag-med">8–15x</span></td></tr>
+                    <tr><td>Training & Book Marketing</td><td>$30,000</td><td>100–200</td><td>35%</td><td>$6,000</td><td>$210K–$420K</td><td><span class="tag tag-med">7–14x</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Customer Acquisition Cost (CAC) & LTV Analysis</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Product Tier</th><th>One-Time License</th><th>Monthly Maintenance</th><th>3-Year LTV</th><th>Target CAC</th><th>LTV:CAC</th><th>Payback Period</th></tr></thead>
+                <tbody>
+                    <tr><td>Starter ($999)</td><td>$999</td><td>$500/mo</td><td>$18,999</td><td>$800</td><td>23.7:1</td><td>&lt;1 month</td></tr>
+                    <tr><td>Base ($4,998)</td><td>$4,998</td><td>$1,500/mo</td><td>$58,998</td><td>$2,000</td><td>29.5:1</td><td>&lt;1 month</td></tr>
+                    <tr><td>Business ($14,998)</td><td>$14,998</td><td>$3,000/mo</td><td>$122,998</td><td>$5,000</td><td>24.6:1</td><td>2 months</td></tr>
+                    <tr><td>Corporate ($24,998)</td><td>$24,998</td><td>$5,000/mo</td><td>$204,998</td><td>$8,000</td><td>25.6:1</td><td>3 months</td></tr>
+                    <tr><td>Training (group)</td><td>$6,000 avg</td><td>Recurring engagements</td><td>$30,000 (5-yr)</td><td>$500</td><td>60:1</td><td>&lt;1 month</td></tr>
+                    <tr><td><strong>Blended Average</strong></td><td><strong>$14,998 avg</strong></td><td><strong>$3,000/mo avg</strong></td><td><strong>$122,998</strong></td><td><strong>$3,500</strong></td><td><strong>35:1</strong></td><td><strong>1–3 months</strong></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>3-Year Revenue Projections</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Revenue Stream</th><th>2026 (Conservative)</th><th>2026 (Base)</th><th>2027 (Base)</th><th>2028 (Base)</th></tr></thead>
+                <tbody>
+                    <tr><td>Software Licenses (one-time)</td><td>$1.5M</td><td>$2.5M</td><td>$4.2M</td><td>$7.1M</td></tr>
+                    <tr><td>Monthly Maintenance (recurring)</td><td>$600K</td><td>$1.2M</td><td>$2.8M</td><td>$5.5M</td></tr>
+                    <tr><td>Corporate Training Programs</td><td>$250K</td><td>$500K</td><td>$900K</td><td>$1.5M</td></tr>
+                    <tr><td>Books & Online Courses</td><td>$50K</td><td>$100K</td><td>$250K</td><td>$500K</td></tr>
+                    <tr><td>Channel/Partner Revenue</td><td>$400K</td><td>$800K</td><td>$2M</td><td>$4M</td></tr>
+                    <tr><td><strong>TOTAL REVENUE</strong></td><td><strong>$2.8M</strong></td><td><strong>$5.1M</strong></td><td><strong>$10.15M</strong></td><td><strong>$18.6M</strong></td></tr>
+                    <tr><td>Marketing Budget</td><td>$600K</td><td>$600K</td><td>$1.2M</td><td>$2M</td></tr>
+                    <tr><td>Marketing ROI</td><td>4.7x</td><td>8.5x</td><td>8.5x</td><td>9.3x</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- TAB 10: ACTION PLAN -->
+<div id="tab-action" class="tab-content">
+    <h2 class="page-title">Action Plan & Roadmap</h2>
+    <p class="page-subtitle">30/60/90-Day Checklist, Quarterly Roadmap, Team Requirements & Key Vendor Contacts</p>
+
+    <div class="stat-grid">
+        <div class="stat-card"><div class="label">Total Action Items (90 days)</div><div class="value">60+</div><div class="sub">Prioritized implementation steps</div></div>
+        <div class="stat-card"><div class="label">Marketing Team Needed</div><div class="value">4–6 FTE</div><div class="sub">By Q3 2026</div></div>
+        <div class="stat-card"><div class="label">Vendor Setup Time (Est.)</div><div class="value">30 days</div><div class="sub">For full marketing stack</div></div>
+        <div class="stat-card"><div class="label">Time to First Qualified Lead</div><div class="value">Week 2</div><div class="sub">With PPC + LinkedIn launch</div></div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>30-Day Action Plan (Days 1–30)</div>
+        <div class="two-col">
+            <div>
+                <h3 style="color: var(--teal); font-size:14px; margin-bottom:12px;">Week 1–2: Foundation</h3>
+                <ul class="checklist" id="checklist-30">
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Set up HubSpot CRM with pipeline stages for enterprise deals</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Create LinkedIn Company Page with all products listed and ISO 27001 badge</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Launch Google Ads account — start Competitor campaign targeting ChatGPT/Copilot keywords</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Set up LinkedIn Ads manager — create first Sponsored Content campaign</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Install Google Analytics 4 + HubSpot tracking on privateaiglobal.com</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Create G2 vendor profile and begin collecting customer reviews</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Register for RSA Conference 2026 — apply for speaking slot</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Register for HIMSS 2026 — apply for speaking slot</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Write and publish first blog post targeting "HIPAA compliant AI" keyword</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Create first LinkedIn lead gen form offering HIPAA AI Whitepaper</li>
+                </ul>
+            </div>
+            <div>
+                <h3 style="color: var(--teal); font-size:14px; margin-bottom:12px;">Week 3–4: Outreach Launch</h3>
+                <ul class="checklist">
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Set up Apollo.io account, build first prospect list of 200 Healthcare CISOs</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Launch first cold email sequence — Healthcare vertical (Template 1)</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Begin LinkedIn connection outreach — 20 targeted contacts per day</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Submit AWS Marketplace vendor application</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Create Gartner Peer Insights vendor profile and submit for analyst briefing</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Publish HIPAA AI Whitepaper as gated content with landing page</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Set up email nurture sequence in HubSpot (8-email new lead sequence)</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Record 4-minute Private GPT product demo video (YouTube + website)</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Reach out to 3 target SI partners (Deloitte, Accenture, IBM) for initial conversation</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Submit Forbes Technology contributor application</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>60-Day Action Plan (Days 31–60)</div>
+        <div class="two-col">
+            <div>
+                <h3 style="color: var(--yellow); font-size:14px; margin-bottom:12px;">Days 31–45: Scale Content & Partnerships</h3>
+                <ul class="checklist">
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Publish 4 SEO blog posts targeting top P1 keywords</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Launch Banking/Finance vertical cold email sequence (Template 2 variant)</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Create industry-specific landing pages: /healthcare-ai, /financial-ai, /legal-ai</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Submit to Forrester Vendor Briefing program</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Set up LinkedIn Sales Navigator (3 seats) for SDR team</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Host first monthly webinar: "Private AI for Healthcare: Live Q&A"</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Pitch TechCrunch and Dark Reading with PR story angle</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Apply for Legaltech NYC 2026 speaking slot and booth</li>
+                </ul>
+            </div>
+            <div>
+                <h3 style="color: var(--yellow); font-size:14px; margin-bottom:12px;">Days 46–60: Optimize & Expand</h3>
+                <ul class="checklist">
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Analyze first 30 days of Google Ads data — pause low performers, increase budget on top keywords</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Complete Azure Marketplace listing application</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Begin Udemy course recording — AI Fundamentals (target 3-hour course)</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Create first case study PDF from top existing client (get approval)</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Publish first LinkedIn carousel post (aim for 10K+ impressions)</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Apply for Money20/20 speaking slot</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Set up PartnerStack for MSP/reseller program portal</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Contact 10 target MSPs (healthcare IT focus) about reseller program</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>90-Day Action Plan (Days 61–90)</div>
+        <div class="two-col">
+            <div>
+                <h3 style="color: var(--green); font-size:14px; margin-bottom:12px;">Days 61–75: Revenue Acceleration</h3>
+                <ul class="checklist">
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Launch ABM Tier 1 campaign for top 50 target accounts</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> First Udemy course live — begin promotional campaign</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Secure first SI partnership agreement (pilot with 1 Tier 2 SI)</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Complete GCP Marketplace listing</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Hire first SDR (Sales Development Representative) or contract out to SDR agency</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Submit Book 1 outline/proposal to 3 business book publishers</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Appear on first industry podcast as guest (AI security or healthcare IT)</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Attend first conference (CES or Legaltech) — collect 50+ business cards/leads</li>
+                </ul>
+            </div>
+            <div>
+                <h3 style="color: var(--green); font-size:14px; margin-bottom:12px;">Days 76–90: Measure & Plan Q2</h3>
+                <ul class="checklist">
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Compile full 90-day marketing report: leads, pipeline, revenue, ROI by channel</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Review and optimize all email sequences based on open/reply data</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Publish second major whitepaper — Vault-to-Vector™ Technical Overview</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> First PR article published (target Dark Reading or HealthcareIT News)</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> First AWS Marketplace listing live (Starter tier)</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> 10+ 5-star G2 reviews collected from existing customers</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Q2 planning session — review budget, adjust channel mix, set OKRs</li>
+                    <li><input type="checkbox" onchange="toggleDone(this)"> Submit HIMSS and RSA speaking applications (if not done Day 1)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Quarterly Roadmap — Full Year 2026</div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h4>Q1 (Jan–Mar): Foundation & Launch</h4>
+                <p>CRM setup, Google/LinkedIn ads live, first SEO content published, HIMSS attendance, Legaltech conference, AWS Marketplace application, first PR pitches sent, first 3 webinars hosted, cold email sequences launched, Apollo.io prospect lists built. Goal: 50 qualified leads, $250K pipeline.</p>
+            </div>
+            <div class="timeline-item">
+                <h4>Q2 (Apr–Jun): Scale & Establish</h4>
+                <p>SXSW + RSA Conference attendance, first major PR article published, Azure Marketplace live, first SI partnership signed, Udemy course launched, ABM Tier 1 campaign running, 5+ podcast appearances, 10+ G2 reviews, first SDR hired, LinkedIn at 5,000 followers. Goal: 150 qualified leads, $1.5M pipeline.</p>
+            </div>
+            <div class="timeline-item">
+                <h4>Q3 (Jul–Sep): Accelerate & Partner</h4>
+                <p>Black Hat attendance, Defense One Summit, CDAO event, GCP Marketplace live, 3 SI partnerships active, 20+ MSP resellers enrolled, Book 1 published on Amazon, LinkedIn Learning course application submitted, Gartner analyst briefing completed, 1st cohort of corporate training programs delivered. Goal: 300 qualified leads, $4M pipeline.</p>
+            </div>
+            <div class="timeline-item">
+                <h4>Q4 (Oct–Dec): Close & Renew</h4>
+                <p>Money20/20 conference, AWS re:Invent, EDUCAUSE, LinkedIn at 25,000+ followers, year-end enterprise budget spend campaign, ABM holiday outreach, Q1 2027 planning, Forrester Wave submission, partner program expanded to 50 MSPs, training program partnerships with 3+ universities. Goal: 500 qualified leads, $10M pipeline, $5M revenue closed.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Team & Resource Requirements</div>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Role</th><th>Hire Quarter</th><th>Type</th><th>Salary/Cost</th><th>Responsibilities</th></tr></thead>
+                <tbody>
+                    <tr><td>VP of Marketing</td><td>Q1 2026</td><td>FTE</td><td>$120K–$160K/yr</td><td>Lead all marketing strategy, manage team, own pipeline targets, report to CEO</td></tr>
+                    <tr><td>Content Marketing Manager</td><td>Q1 2026</td><td>FTE</td><td>$70K–$90K/yr</td><td>Blog, whitepapers, SEO content, LinkedIn content calendar, email sequences</td></tr>
+                    <tr><td>SDR (Sales Dev Rep) #1</td><td>Q2 2026</td><td>FTE</td><td>$50K base + $30K commission</td><td>Cold email, LinkedIn outreach, qualify inbound leads, schedule demos for AEs</td></tr>
+                    <tr><td>SDR #2 & #3</td><td>Q3 2026</td><td>FTE</td><td>$50K base + $30K commission each</td><td>Expand outbound capacity; ABM Tier 2/3 accounts</td></tr>
+                    <tr><td>Digital Marketing Specialist</td><td>Q2 2026</td><td>FTE or Contractor</td><td>$60K–$80K/yr</td><td>Google Ads, LinkedIn Ads, landing pages, A/B testing, analytics reporting</td></tr>
+                    <tr><td>PR Agency / Consultant</td><td>Q1 2026</td><td>Agency Retainer</td><td>$5K–$8K/month</td><td>Media pitching, press releases, analyst relations coordination, speaking applications</td></tr>
+                    <tr><td>SEO Agency</td><td>Q1 2026</td><td>Agency Retainer</td><td>$3K–$5K/month</td><td>Technical SEO, link building, keyword tracking, competitive analysis</td></tr>
+                    <tr><td>Graphic Designer</td><td>Q1 2026</td><td>Freelance</td><td>$3K–$5K/month</td><td>Social media graphics, whitepapers, conference booth materials, email templates</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span class="dot"></span>Key Vendor & Resource Links</div>
+        <div class="three-col">
+            <div class="card">
+                <h3>Advertising Platforms</h3>
+                <ul>
+                    <li><a href="https://ads.google.com" target="_blank" class="ext-link">Google Ads</a> — PPC + Display + YouTube</li>
+                    <li><a href="https://business.linkedin.com/marketing-solutions" target="_blank" class="ext-link">LinkedIn Ads Manager</a> — B2B advertising</li>
+                    <li><a href="https://business.facebook.com" target="_blank" class="ext-link">Meta Business Suite</a> — Retargeting only</li>
+                    <li><a href="https://ads.microsoft.com" target="_blank" class="ext-link">Microsoft Ads</a> — Bing/Edge users (often enterprise)</li>
+                    <li><a href="https://www.reddit.com/advertising" target="_blank" class="ext-link">Reddit Ads</a> — r/cybersecurity, r/MachineLearning</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Marketing Tools</h3>
+                <ul>
+                    <li><a href="https://hubspot.com" target="_blank" class="ext-link">HubSpot</a> — CRM + email + marketing hub</li>
+                    <li><a href="https://apollo.io" target="_blank" class="ext-link">Apollo.io</a> — Prospecting + email sequences</li>
+                    <li><a href="https://ahrefs.com" target="_blank" class="ext-link">Ahrefs</a> — SEO research and monitoring</li>
+                    <li><a href="https://semrush.com" target="_blank" class="ext-link">SEMrush</a> — Competitor SEO analysis</li>
+                    <li><a href="https://www.canva.com" target="_blank" class="ext-link">Canva Pro</a> — Design for social + content</li>
+                    <li><a href="https://vidyard.com" target="_blank" class="ext-link">Vidyard</a> — Personalized video outreach</li>
+                    <li><a href="https://pandadoc.com" target="_blank" class="ext-link">PandaDoc</a> — Proposals + e-signatures</li>
+                    <li><a href="https://gong.io" target="_blank" class="ext-link">Gong.io</a> — Sales call recording + AI insights</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Contact & Support</h3>
+                <ul>
+                    <li><strong>Company:</strong> Private AI Global</li>
+                    <li><strong>Website:</strong> <a href="https://privateaiglobal.com" target="_blank" class="ext-link">privateaiglobal.com</a></li>
+                    <li><strong>Email:</strong> <a href="mailto:info@PrivateAIglobal.com" class="ext-link">info@PrivateAIglobal.com</a></li>
+                    <li><strong>Phone:</strong> +1 (346) 515-0361</li>
+                    <li><strong>Certification:</strong> ISO 27001 Certified</li>
+                    <li><strong>Deployments:</strong> 50+ enterprise clients</li>
+                    <li><strong>Retention:</strong> 98% client retention</li>
+                    <li><strong>Plan Author:</strong> Strategic Marketing Team 2026</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>Private AI Global — Marketing & Promotion Plan 2026 &nbsp;|&nbsp; <a href="https://privateaiglobal.com">privateaiglobal.com</a> &nbsp;|&nbsp; <a href="mailto:info@PrivateAIglobal.com">info@PrivateAIglobal.com</a> &nbsp;|&nbsp; +1 (346) 515-0361 &nbsp;|&nbsp; ISO 27001 Certified</p>
+    <p style="margin-top:6px;">Zero-Exposure Architecture™ &nbsp;|&nbsp; Vault-to-Vector™ &nbsp;|&nbsp; SecureRAG™</p>
+</footer>
+
+<script>
+// ─── TAB NAVIGATION ───────────────────────────────────────────────
+function showTab(id) {
+    document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    event.target.classList.add('active');
+}
+
+// ─── CHECKBOX TOGGLE ──────────────────────────────────────────────
+function toggleDone(checkbox) {
+    const li = checkbox.closest('li');
+    if (checkbox.checked) { li.classList.add('done'); } else { li.classList.remove('done'); }
+}
+
+// ─── CHART.JS CHARTS ──────────────────────────────────────────────
+const teal = '#00c9a7';
+const tealDark = '#009e84';
+const tealLight = '#00e5c0';
+const blue = '#4cc9f0';
+const yellow = '#ffd166';
+const red = '#ff4d6d';
+const purple = '#7b2fff';
+const green = '#06d6a0';
+const orange = '#f77f00';
+const pink = '#f72585';
+
+Chart.defaults.color = '#8ab8b0';
+Chart.defaults.borderColor = '#1e3040';
+Chart.defaults.font.family = "'Segoe UI', system-ui, sans-serif";
+
+// Chart 1 — Market Growth Line Chart (Tab 1)
+new Chart(document.getElementById('growthChart'), {
+    type: 'line',
+    data: {
+        labels: ['2024', '2025', '2026', '2027', '2028', '2029', '2030'],
+        datasets: [
+            {
+                label: 'Private AI Market ($B)',
+                data: [89, 142, 210, 318, 490, 740, 1100],
+                borderColor: teal,
+                backgroundColor: 'rgba(0,201,167,0.12)',
+                fill: true,
+                tension: 0.4,
+                pointBackgroundColor: teal,
+                pointRadius: 5,
+            },
+            {
+                label: 'Enterprise AI Overall ($B)',
+                data: [200, 320, 487, 720, 1060, 1450, 1800],
+                borderColor: blue,
+                backgroundColor: 'rgba(76,201,240,0.08)',
+                fill: true,
+                tension: 0.4,
+                pointBackgroundColor: blue,
+                pointRadius: 5,
+                borderDash: [5, 5],
+            }
+        ]
+    },
+    options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { position: 'top' }, tooltip: { mode: 'index', intersect: false } },
+        scales: {
+            x: { grid: { color: '#1e3040' } },
+            y: { grid: { color: '#1e3040' }, ticks: { callback: v => '$' + v + 'B' } }
+        }
+    }
+});
+
+// Chart 2 — Revenue by product line (Tab 1)
+new Chart(document.getElementById('revenueLineChart'), {
+    type: 'bar',
+    data: {
+        labels: ['Starter\n$999', 'Base\n$4,998', 'Business\n$14,998', 'Corporate\n$24,998', 'Training', 'Books/Courses'],
+        datasets: [{
+            label: 'Target Revenue ($K) 2026',
+            data: [200, 600, 1800, 1500, 750, 100],
+            backgroundColor: [
+                'rgba(0,201,167,0.7)', 'rgba(76,201,240,0.7)',
+                'rgba(0,229,192,0.7)', 'rgba(123,47,255,0.7)',
+                'rgba(255,209,102,0.7)', 'rgba(255,77,109,0.7)'
+            ],
+            borderColor: [teal, blue, tealLight, purple, yellow, red],
+            borderWidth: 1,
+            borderRadius: 6,
+        }]
+    },
+    options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { display: false } },
+        scales: {
+            x: { grid: { color: '#1e3040' } },
+            y: { grid: { color: '#1e3040' }, ticks: { callback: v => '$' + v + 'K' } }
+        }
+    }
+});
+
+// Chart 3 — Industry bar chart (Tab 2)
+new Chart(document.getElementById('industryBarChart'), {
+    type: 'bar',
+    data: {
+        labels: ['Finance', 'Healthcare', 'Government', 'Pharma', 'Manufacturing', 'Legal', 'Insurance', 'Education'],
+        datasets: [{
+            label: 'Market Size ($B, 2026)',
+            data: [130, 102, 87, 63, 55, 48, 42, 28],
+            backgroundColor: [
+                'rgba(76,201,240,0.75)', 'rgba(0,201,167,0.75)',
+                'rgba(123,47,255,0.75)', 'rgba(255,209,102,0.75)',
+                'rgba(6,214,160,0.75)', 'rgba(255,77,109,0.75)',
+                'rgba(247,127,0,0.75)', 'rgba(0,229,192,0.75)'
+            ],
+            borderRadius: 6,
+        }]
+    },
+    options: {
+        indexAxis: 'y',
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { display: false } },
+        scales: {
+            x: { grid: { color: '#1e3040' }, ticks: { callback: v => '$' + v + 'B' } },
+            y: { grid: { color: '#1e3040' } }
+        }
+    }
+});
+
+// Chart 4 — Deployment preference pie (Tab 2)
+new Chart(document.getElementById('deploymentPieChart'), {
+    type: 'doughnut',
+    data: {
+        labels: ['On-Premise/Private Cloud', 'Hybrid (Private + Cloud)', 'Public Cloud Only', 'Undecided'],
+        datasets: [{
+            data: [37, 27, 22, 14],
+            backgroundColor: [teal, blue, purple, yellow],
+            borderColor: '#161f2a',
+            borderWidth: 3,
+        }]
+    },
+    options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: {
+            legend: { position: 'bottom' },
+            tooltip: { callbacks: { label: ctx => ctx.label + ': ' + ctx.parsed + '%' } }
+        },
+        cutout: '65%'
+    }
+});
+
+// Chart 5 — Channel mix pie (Tab 6)
+new Chart(document.getElementById('channelPieChart'), {
+    type: 'pie',
+    data: {
+        labels: ['Direct Sales', 'Cloud Marketplaces', 'System Integrators', 'MSP/Resellers', 'OEM Partnerships', 'Academic/Training'],
+        datasets: [{
+            data: [35, 20, 18, 15, 8, 4],
+            backgroundColor: [teal, blue, purple, yellow, green, orange],
+            borderColor: '#161f2a',
+            borderWidth: 3,
+        }]
+    },
+    options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: {
+            legend: { position: 'bottom', labels: { font: { size: 11 } } },
+            tooltip: { callbacks: { label: ctx => ctx.label + ': ' + ctx.parsed + '%' } }
+        }
+    }
+});
+
+// Chart 6 — Budget doughnut (Tab 9)
+new Chart(document.getElementById('budgetDoughnutChart'), {
+    type: 'doughnut',
+    data: {
+        labels: ['Events & Conferences', 'LinkedIn & ABM', 'PR & Analyst Relations', 'Content Marketing & SEO', 'Google PPC', 'SDR & Outbound', 'Channel Development', 'Training & Books'],
+        datasets: [{
+            data: [150000, 120000, 80000, 60000, 60000, 60000, 40000, 30000],
+            backgroundColor: [teal, blue, purple, yellow, green, orange, pink, red],
+            borderColor: '#161f2a',
+            borderWidth: 3,
+        }]
+    },
+    options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: {
+            legend: { position: 'bottom', labels: { font: { size: 11 } } },
+            tooltip: { callbacks: { label: ctx => ctx.label + ': $' + ctx.parsed.toLocaleString() } }
+        },
+        cutout: '55%'
+    }
+});
+
+// Chart 7 — Revenue projection line (Tab 9)
+new Chart(document.getElementById('revenueProjectionChart'), {
+    type: 'line',
+    data: {
+        labels: ['Q1 \'26', 'Q2 \'26', 'Q3 \'26', 'Q4 \'26', 'Q1 \'27', 'Q2 \'27', 'Q3 \'27', 'Q4 \'27', 'Q1 \'28', 'Q2 \'28', 'Q3 \'28', 'Q4 \'28'],
+        datasets: [
+            {
+                label: 'Conservative Revenue ($M)',
+                data: [0.3, 0.5, 0.8, 1.2, 1.6, 2.1, 2.8, 3.65, 4.5, 5.5, 6.8, 8.2],
+                borderColor: teal,
+                backgroundColor: 'rgba(0,201,167,0.1)',
+                fill: true, tension: 0.4,
+                pointBackgroundColor: teal, pointRadius: 4,
+            },
+            {
+                label: 'Base Case Revenue ($M)',
+                data: [0.5, 0.9, 1.5, 2.2, 3.0, 4.1, 5.4, 7.0, 8.8, 11.0, 13.5, 16.5],
+                borderColor: blue,
+                backgroundColor: 'rgba(76,201,240,0.08)',
+                fill: true, tension: 0.4,
+                pointBackgroundColor: blue, pointRadius: 4,
+            },
+            {
+                label: 'Optimistic Revenue ($M)',
+                data: [0.8, 1.5, 2.5, 3.8, 5.2, 7.0, 9.2, 12.0, 15.0, 19.0, 24.0, 30.0],
+                borderColor: yellow,
+                backgroundColor: 'rgba(255,209,102,0.06)',
+                fill: false, tension: 0.4,
+                pointBackgroundColor: yellow, pointRadius: 4,
+                borderDash: [6, 3],
+            }
+        ]
+    },
+    options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { position: 'top' }, tooltip: { mode: 'index', intersect: false } },
+        scales: {
+            x: { grid: { color: '#1e3040' } },
+            y: { grid: { color: '#1e3040' }, ticks: { callback: v => '$' + v + 'M' } }
+        }
+    }
+});
+</script>
+</body>
+</html>
